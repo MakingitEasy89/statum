@@ -4617,15 +4617,6 @@
     },
     {
       "sport": "cfb",
-      "gameId": 401862837,
-      "homeTeam": "East Carolina",
-      "awayTeam": "Florida Atlantic",
-      "predictedMargin": 21.9,
-      "predictedTotal": 60.2,
-      "snapshotDate": "2026-11-01"
-    },
-    {
-      "sport": "cfb",
       "gameId": 401862839,
       "homeTeam": "South Florida",
       "awayTeam": "Tulane",
@@ -4798,15 +4789,6 @@
     },
     {
       "sport": "cfb",
-      "gameId": 401858537,
-      "homeTeam": "Northwestern",
-      "awayTeam": "Illinois",
-      "predictedMargin": 10.4,
-      "predictedTotal": 49.2,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
       "gameId": 401862843,
       "homeTeam": "North Texas",
       "awayTeam": "UAB",
@@ -4821,33 +4803,6 @@
       "awayTeam": "Kansas",
       "predictedMargin": 3.7,
       "predictedTotal": 56.1,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401858313,
-      "homeTeam": "North Carolina",
-      "awayTeam": "NC State",
-      "predictedMargin": 7.8,
-      "predictedTotal": 52.1,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401858311,
-      "homeTeam": "Miami",
-      "awayTeam": "Boston College",
-      "predictedMargin": 39.3,
-      "predictedTotal": 54.5,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401856761,
-      "homeTeam": "Kentucky",
-      "awayTeam": "Louisville",
-      "predictedMargin": -1.5,
-      "predictedTotal": 55.0,
       "snapshotDate": "2026-11-08"
     },
     {
@@ -4870,29 +4825,11 @@
     },
     {
       "sport": "cfb",
-      "gameId": 401871103,
-      "homeTeam": "Old Dominion",
-      "awayTeam": "Southern Miss",
-      "predictedMargin": 15.2,
-      "predictedTotal": 53.0,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
       "gameId": 401858316,
       "homeTeam": "Stanford",
       "awayTeam": "SMU",
       "predictedMargin": -16.0,
       "predictedTotal": 54.2,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401862842,
-      "homeTeam": "Charlotte",
-      "awayTeam": "Navy",
-      "predictedMargin": -12.7,
-      "predictedTotal": 56.0,
       "snapshotDate": "2026-11-08"
     },
     {
@@ -4960,29 +4897,11 @@
     },
     {
       "sport": "cfb",
-      "gameId": 401869954,
-      "homeTeam": "Georgia Southern",
-      "awayTeam": "Louisiana Tech",
-      "predictedMargin": 0.4,
-      "predictedTotal": 53.2,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
       "gameId": 401856764,
       "homeTeam": "Clemson",
       "awayTeam": "South Carolina",
       "predictedMargin": 10.7,
       "predictedTotal": 48.6,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401871102,
-      "homeTeam": "UL Monroe",
-      "awayTeam": "Marshall",
-      "predictedMargin": -1.0,
-      "predictedTotal": 54.7,
       "snapshotDate": "2026-11-08"
     },
     {
@@ -5028,51 +4947,6 @@
       "awayTeam": "Cincinnati",
       "predictedMargin": 17.0,
       "predictedTotal": 54.9,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401856758,
-      "homeTeam": "Arkansas",
-      "awayTeam": "LSU",
-      "predictedMargin": -3.8,
-      "predictedTotal": 52.5,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401858314,
-      "homeTeam": "Syracuse",
-      "awayTeam": "Notre Dame",
-      "predictedMargin": -21.1,
-      "predictedTotal": 56.1,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401861969,
-      "homeTeam": "Wyoming",
-      "awayTeam": "UConn",
-      "predictedMargin": -1.2,
-      "predictedTotal": 50.5,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401858540,
-      "homeTeam": "Ohio State",
-      "awayTeam": "Michigan",
-      "predictedMargin": 26.7,
-      "predictedTotal": 44.6,
-      "snapshotDate": "2026-11-08"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401866474,
-      "homeTeam": "Ball State",
-      "awayTeam": "Central Michigan",
-      "predictedMargin": -1.8,
-      "predictedTotal": 48.0,
       "snapshotDate": "2026-11-08"
     },
     {
@@ -88639,18 +88513,326 @@
       "hit": false,
       "snapshotDate": "2026-11-08",
       "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Florida Atlantic @ East Carolina",
+      "stat": "winner",
+      "line": 21.9,
+      "actual": -26,
+      "hit": false,
+      "snapshotDate": "2026-11-01",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Florida Atlantic @ East Carolina",
+      "stat": "total_within3",
+      "line": 60.2,
+      "actual": 58,
+      "hit": true,
+      "snapshotDate": "2026-11-01",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Illinois @ Northwestern",
+      "stat": "winner",
+      "line": 10.4,
+      "actual": 14,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Illinois @ Northwestern",
+      "stat": "total_within3",
+      "line": 49.2,
+      "actual": 48,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "NC State @ North Carolina",
+      "stat": "winner",
+      "line": 7.8,
+      "actual": 29,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "NC State @ North Carolina",
+      "stat": "total_within3",
+      "line": 52.1,
+      "actual": 41,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Boston College @ Miami",
+      "stat": "winner",
+      "line": 39.3,
+      "actual": 34,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Boston College @ Miami",
+      "stat": "total_within3",
+      "line": 54.5,
+      "actual": 56,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Louisville @ Kentucky",
+      "stat": "winner",
+      "line": -1.5,
+      "actual": 3,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Louisville @ Kentucky",
+      "stat": "total_within3",
+      "line": 55.0,
+      "actual": 45,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Southern Miss @ Old Dominion",
+      "stat": "winner",
+      "line": 15.2,
+      "actual": -17,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Southern Miss @ Old Dominion",
+      "stat": "total_within3",
+      "line": 53.0,
+      "actual": 37,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Navy @ Charlotte",
+      "stat": "winner",
+      "line": -12.7,
+      "actual": -2,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Navy @ Charlotte",
+      "stat": "total_within3",
+      "line": 56.0,
+      "actual": 54,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Louisiana Tech @ Georgia Southern",
+      "stat": "winner",
+      "line": 0.4,
+      "actual": 38,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Louisiana Tech @ Georgia Southern",
+      "stat": "total_within3",
+      "line": 53.2,
+      "actual": 44,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Marshall @ UL Monroe",
+      "stat": "winner",
+      "line": -1.0,
+      "actual": -10,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Marshall @ UL Monroe",
+      "stat": "total_within3",
+      "line": 54.7,
+      "actual": 44,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "LSU @ Arkansas",
+      "stat": "winner",
+      "line": -3.8,
+      "actual": -15,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "LSU @ Arkansas",
+      "stat": "total_within3",
+      "line": 52.5,
+      "actual": 35,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Notre Dame @ Syracuse",
+      "stat": "winner",
+      "line": -21.1,
+      "actual": -35,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Notre Dame @ Syracuse",
+      "stat": "total_within3",
+      "line": 56.1,
+      "actual": 69,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "UConn @ Wyoming",
+      "stat": "winner",
+      "line": -1.2,
+      "actual": -7,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "UConn @ Wyoming",
+      "stat": "total_within3",
+      "line": 50.5,
+      "actual": 27,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Michigan @ Ohio State",
+      "stat": "winner",
+      "line": 26.7,
+      "actual": 45,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Michigan @ Ohio State",
+      "stat": "total_within3",
+      "line": 44.6,
+      "actual": 45,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Central Michigan @ Ball State",
+      "stat": "winner",
+      "line": -1.8,
+      "actual": -7,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Central Michigan @ Ball State",
+      "stat": "total_within3",
+      "line": 48.0,
+      "actual": 27,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-11-28"
     }
   ],
   "summary": {
     "cfb_winner": {
-      "graded": 622,
-      "hits": 409,
-      "rate": 65.8
+      "graded": 636,
+      "hits": 420,
+      "rate": 66.0
     },
     "cfb_total_within3": {
-      "graded": 622,
-      "hits": 78,
-      "rate": 12.5
+      "graded": 636,
+      "hits": 83,
+      "rate": 13.1
     },
     "nfl_p25": {
       "graded": 1911,
