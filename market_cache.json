@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-11-28T21:49:42+00:00",
+ "lastRun": "2026-11-29T10:06:01+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,7 +10,7 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 62.0
+       "pct": 68.0
       },
       {
        "name": "CeeDee Lamb",
@@ -30,15 +30,15 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 59.0
+       "pct": 58.0
+      },
+      {
+       "name": "Dak Prescott",
+       "pct": 12.0
       },
       {
        "name": "Kirk Cousins",
        "pct": 11.0
-      },
-      {
-       "name": "Dak Prescott",
-       "pct": 8.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-11-28T21:49:42+00:00",
+   "fetchedAt": "2026-11-29T10:06:01+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -79,25 +79,26 @@
     "Los Angeles": 1.0,
     "Indiana": 5.0,
     "Houston": 1.0,
-    "Golden State": 38.0,
+    "Golden State": 35.0,
     "Dallas": 3.0,
+    "Chicago": 1.0,
     "Atlanta": 12.0
    },
-   "fetchedAt": "2026-11-28T21:49:42+00:00",
+   "fetchedAt": "2026-11-29T10:06:01+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-11-28T21:49:42+00:00",
+   "fetchedAt": "2026-11-29T10:06:01+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-11-28T21:49:42+00:00",
+   "fetchedAt": "2026-11-29T10:06:01+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -105,20 +106,20 @@
     {
      "ticker": "KXWNBA-27-GS",
      "name": "Golden State",
-     "price": 38.0,
+     "price": 35.0,
      "depth": null,
      "flow": {
-      "totalVolume": 2646.1,
-      "latestOI": 3384.67,
-      "oiChange": 1879.04,
+      "totalVolume": 2671.05,
+      "latestOI": 3379.72,
+      "oiChange": 1885.8999999999999,
       "oiSeries": [
-       1505.63,
        1493.82,
        2557.35,
        2756.34,
        2737.49,
        3372.06,
-       3384.67
+       3384.67,
+       3379.72
       ]
      }
     },
@@ -128,13 +129,13 @@
      "price": 16.0,
      "depth": null,
      "flow": {
-      "totalVolume": 60.25,
+      "totalVolume": 45.64,
       "latestOI": 263.05,
       "oiChange": 39.46000000000001,
       "oiSeries": [
        223.59,
        223.59,
-       223.59,
+       263.05,
        263.05,
        263.05
       ]
@@ -153,14 +154,14 @@
        125.59,
        125.59,
        125.59,
-       125.59,
+       170.05,
        170.05,
        170.05
       ]
      }
     }
    ],
-   "fetchedAt": "2026-11-28T21:49:42+00:00",
+   "fetchedAt": "2026-11-29T10:06:01+00:00",
    "stale": false
   }
  }
