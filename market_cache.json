@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-11-29T21:49:29+00:00",
+ "lastRun": "2026-11-29T22:33:40+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-11-29T21:49:29+00:00",
+   "fetchedAt": "2026-11-29T22:33:40+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -84,21 +84,21 @@
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-11-29T21:49:29+00:00",
+   "fetchedAt": "2026-11-29T22:33:40+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-11-29T21:49:29+00:00",
+   "fetchedAt": "2026-11-29T22:33:40+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-11-29T21:49:29+00:00",
+   "fetchedAt": "2026-11-29T22:33:40+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -106,7 +106,7 @@
     {
      "ticker": "KXWNBA-27-GS",
      "name": "Golden State",
-     "price": 35.0,
+     "price": 36.0,
      "depth": null,
      "flow": {
       "totalVolume": 2671.05,
@@ -120,6 +120,22 @@
        3372.06,
        3384.67,
        3379.72
+      ]
+     }
+    },
+    {
+     "ticker": "KXWNBA-27-ATL",
+     "name": "Atlanta",
+     "price": 17.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 133.88,
+      "latestOI": 92.64,
+      "oiChange": 39.46,
+      "oiSeries": [
+       53.18,
+       53.18,
+       92.64
       ]
      }
     },
@@ -140,29 +156,10 @@
        263.05
       ]
      }
-    },
-    {
-     "ticker": "KXWNBA-27-MIN",
-     "name": "Minnesota",
-     "price": 14.0,
-     "depth": null,
-     "flow": {
-      "totalVolume": 44.46,
-      "latestOI": 170.05,
-      "oiChange": 44.46000000000001,
-      "oiSeries": [
-       125.59,
-       125.59,
-       125.59,
-       170.05,
-       170.05,
-       170.05
-      ]
-     }
     }
    ],
-   "fetchedAt": "2026-11-29T10:06:01+00:00",
-   "stale": true
+   "fetchedAt": "2026-11-29T22:33:40+00:00",
+   "stale": false
   }
  }
 }
