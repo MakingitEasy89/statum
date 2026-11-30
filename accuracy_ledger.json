@@ -4756,36 +4756,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Jerry Jeudy",
-      "stat": "Receptions",
-      "p25": 3.0,
-      "p50": 5.0,
-      "p75": 6.0,
-      "shown": {
-        "p25": 58.8,
-        "p50": 23.5,
-        "p75": 5.9
-      },
-      "gamelogLenAtSnapshot": 43,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Jerry Jeudy",
-      "stat": "Receiving Yards",
-      "p25": 29.0,
-      "p50": 72.0,
-      "p75": 85.0,
-      "shown": {
-        "p25": 47.1,
-        "p50": 11.8,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 43,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
       "player": "A.J. Brown",
       "stat": "Receptions",
       "p25": 3.0,
@@ -5169,36 +5139,6 @@
       "shown": {
         "p25": 66.7,
         "p50": 33.3,
-        "p75": 33.3
-      },
-      "gamelogLenAtSnapshot": 10,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "KC Concepcion",
-      "stat": "Receptions",
-      "p25": 3.0,
-      "p50": 4.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 33.3,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 10,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "KC Concepcion",
-      "stat": "Receiving Yards",
-      "p25": 18.0,
-      "p50": 37.0,
-      "p75": 53.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 66.7,
         "p75": 33.3
       },
       "gamelogLenAtSnapshot": 10,
@@ -5779,36 +5719,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Tre Tucker",
-      "stat": "Receptions",
-      "p25": 2.0,
-      "p50": 2.0,
-      "p75": 3.0,
-      "shown": {
-        "p25": 94.1,
-        "p50": 94.1,
-        "p75": 64.7
-      },
-      "gamelogLenAtSnapshot": 45,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Tre Tucker",
-      "stat": "Receiving Yards",
-      "p25": 18.0,
-      "p50": 24.0,
-      "p75": 41.0,
-      "shown": {
-        "p25": 82.4,
-        "p50": 76.5,
-        "p75": 41.2
-      },
-      "gamelogLenAtSnapshot": 45,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
       "player": "Sterling Shepard",
       "stat": "Receptions",
       "p25": 1.0,
@@ -5880,36 +5790,6 @@
         "p75": 30.0
       },
       "gamelogLenAtSnapshot": 34,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Mike Washington Jr.",
-      "stat": "Rush Attempts",
-      "p25": 4.0,
-      "p50": 6.0,
-      "p75": 9.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 100.0,
-        "p75": 33.3
-      },
-      "gamelogLenAtSnapshot": 11,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Mike Washington Jr.",
-      "stat": "Rush Yards",
-      "p25": 15.0,
-      "p50": 34.0,
-      "p75": 45.0,
-      "shown": {
-        "p25": 66.7,
-        "p50": 33.3,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 11,
       "snapshotDate": "2026-11-23"
     },
     {
@@ -9843,6 +9723,141 @@
       "snapshotDate": "2026-11-30",
       "marketMargin": 6.5,
       "marketTotal": null
+    },
+    {
+      "sport": "nfl",
+      "player": "Jerry Jeudy",
+      "stat": "Receptions",
+      "p25": 3.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "shown": {
+        "p25": 58.8,
+        "p50": 23.5,
+        "p75": 5.9
+      },
+      "gamelogLenAtSnapshot": 44,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Jerry Jeudy",
+      "stat": "Receiving Yards",
+      "p25": 29.0,
+      "p50": 72.0,
+      "p75": 85.0,
+      "shown": {
+        "p25": 47.1,
+        "p50": 11.8,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 44,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Tre Tucker",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 2.0,
+      "p75": 3.0,
+      "shown": {
+        "p25": 94.1,
+        "p50": 94.1,
+        "p75": 64.7
+      },
+      "gamelogLenAtSnapshot": 46,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Tre Tucker",
+      "stat": "Receiving Yards",
+      "p25": 18.0,
+      "p50": 24.0,
+      "p75": 41.0,
+      "shown": {
+        "p25": 82.4,
+        "p50": 76.5,
+        "p75": 41.2
+      },
+      "gamelogLenAtSnapshot": 46,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "KC Concepcion",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 4.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 66.7,
+        "p75": 33.3
+      },
+      "gamelogLenAtSnapshot": 11,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "KC Concepcion",
+      "stat": "Receiving Yards",
+      "p25": 23.0,
+      "p50": 37.0,
+      "p75": 48.0,
+      "shown": {
+        "p25": 66.7,
+        "p50": 66.7,
+        "p75": 66.7
+      },
+      "gamelogLenAtSnapshot": 11,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Attempts",
+      "p25": 4.0,
+      "p50": 6.0,
+      "p75": 9.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 100.0,
+        "p75": 50.0
+      },
+      "gamelogLenAtSnapshot": 12,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Yards",
+      "p25": 15.0,
+      "p50": 34.0,
+      "p75": 45.0,
+      "shown": {
+        "p25": 75.0,
+        "p50": 25.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 12,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Fernando Mendoza",
+      "stat": "Passing Yards",
+      "p25": 95.0,
+      "p50": 143.0,
+      "p75": 205.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 100.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 4,
+      "snapshotDate": "2026-11-30"
     }
   ],
   "graded": [
@@ -94796,6 +94811,294 @@
       "snapshotDate": "2026-11-24",
       "gradedDate": "2026-11-30",
       "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Jerry Jeudy",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 5.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 58.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Jerry Jeudy",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 5.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 23.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Jerry Jeudy",
+      "stat": "Receptions",
+      "line": 6.0,
+      "actual": 5.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 5.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Jerry Jeudy",
+      "stat": "Receiving Yards",
+      "line": 29.0,
+      "actual": 70.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 47.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Jerry Jeudy",
+      "stat": "Receiving Yards",
+      "line": 72.0,
+      "actual": 70.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 11.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Jerry Jeudy",
+      "stat": "Receiving Yards",
+      "line": 85.0,
+      "actual": 70.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "KC Concepcion",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 5.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "KC Concepcion",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 5.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "KC Concepcion",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 5.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "KC Concepcion",
+      "stat": "Receiving Yards",
+      "line": 18.0,
+      "actual": 62.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "KC Concepcion",
+      "stat": "Receiving Yards",
+      "line": 37.0,
+      "actual": 62.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "KC Concepcion",
+      "stat": "Receiving Yards",
+      "line": 53.0,
+      "actual": 62.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Tre Tucker",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 94.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Tre Tucker",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 94.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Tre Tucker",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 64.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Tre Tucker",
+      "stat": "Receiving Yards",
+      "line": 18.0,
+      "actual": 24.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 82.4
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Tre Tucker",
+      "stat": "Receiving Yards",
+      "line": 24.0,
+      "actual": 24.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 76.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Tre Tucker",
+      "stat": "Receiving Yards",
+      "line": 41.0,
+      "actual": 24.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 41.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Attempts",
+      "line": 4.0,
+      "actual": 9.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Attempts",
+      "line": 6.0,
+      "actual": 9.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Attempts",
+      "line": 9.0,
+      "actual": 9.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Yards",
+      "line": 15.0,
+      "actual": 19.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Yards",
+      "line": 34.0,
+      "actual": 19.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Yards",
+      "line": 45.0,
+      "actual": 19.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 0.0
     }
   ],
   "summary": {
@@ -94810,19 +95113,19 @@
       "rate": 13.5
     },
     "nfl_p25": {
-      "graded": 2057,
-      "hits": 1372,
-      "rate": 66.7
+      "graded": 2065,
+      "hits": 1379,
+      "rate": 66.8
     },
     "nfl_p50": {
-      "graded": 2057,
-      "hits": 942,
-      "rate": 45.8
+      "graded": 2065,
+      "hits": 947,
+      "rate": 45.9
     },
     "nfl_p75": {
-      "graded": 2057,
-      "hits": 554,
-      "rate": 26.9
+      "graded": 2065,
+      "hits": 557,
+      "rate": 27.0
     }
   }
 }
