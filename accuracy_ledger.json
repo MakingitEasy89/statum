@@ -4686,16 +4686,6 @@
       "snapshotDate": "2026-11-02"
     },
     {
-      "sport": "nfl",
-      "player": "Sam Darnold",
-      "stat": "Passing Yards",
-      "p25": 232.0,
-      "p50": 245.0,
-      "p75": 273.0,
-      "gamelogLenAtSnapshot": 45,
-      "snapshotDate": "2026-11-03"
-    },
-    {
       "sport": "cfb",
       "gameId": 401862844,
       "homeTeam": "Army",
@@ -4732,36 +4722,6 @@
         "p75": 31.6
       },
       "gamelogLenAtSnapshot": 39,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Jaxon Smith-Njigba",
-      "stat": "Receptions",
-      "p25": 4.0,
-      "p50": 5.0,
-      "p75": 8.0,
-      "shown": {
-        "p25": 90.0,
-        "p50": 80.0,
-        "p75": 55.0
-      },
-      "gamelogLenAtSnapshot": 47,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Jaxon Smith-Njigba",
-      "stat": "Receiving Yards",
-      "p25": 39.0,
-      "p50": 69.0,
-      "p75": 83.0,
-      "shown": {
-        "p25": 85.0,
-        "p50": 85.0,
-        "p75": 75.0
-      },
-      "gamelogLenAtSnapshot": 47,
       "snapshotDate": "2026-11-19"
     },
     {
@@ -4886,66 +4846,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Cooper Kupp",
-      "stat": "Receptions",
-      "p25": 3.0,
-      "p50": 5.0,
-      "p75": 6.0,
-      "shown": {
-        "p25": 52.6,
-        "p50": 26.3,
-        "p75": 15.8
-      },
-      "gamelogLenAtSnapshot": 43,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Cooper Kupp",
-      "stat": "Receiving Yards",
-      "p25": 29.0,
-      "p50": 55.0,
-      "p75": 89.0,
-      "shown": {
-        "p25": 68.4,
-        "p50": 26.3,
-        "p75": 5.3
-      },
-      "gamelogLenAtSnapshot": 43,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Hunter Henry",
-      "stat": "Receptions",
-      "p25": 2.0,
-      "p50": 4.0,
-      "p75": 6.0,
-      "shown": {
-        "p25": 76.2,
-        "p50": 42.9,
-        "p75": 14.3
-      },
-      "gamelogLenAtSnapshot": 47,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Hunter Henry",
-      "stat": "Receiving Yards",
-      "p25": 17.0,
-      "p50": 40.0,
-      "p75": 57.0,
-      "shown": {
-        "p25": 76.2,
-        "p50": 47.6,
-        "p75": 23.8
-      },
-      "gamelogLenAtSnapshot": 47,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
       "player": "Michael Wilson",
       "stat": "Receptions",
       "p25": 2.0,
@@ -5036,36 +4936,6 @@
     },
     {
       "sport": "nfl",
-      "player": "DeMario Douglas",
-      "stat": "Receptions",
-      "p25": 3.0,
-      "p50": 4.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 30.0,
-        "p50": 10.0,
-        "p75": 5.0
-      },
-      "gamelogLenAtSnapshot": 46,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "DeMario Douglas",
-      "stat": "Receiving Yards",
-      "p25": 14.0,
-      "p50": 34.0,
-      "p75": 59.0,
-      "shown": {
-        "p25": 60.0,
-        "p50": 40.0,
-        "p75": 10.0
-      },
-      "gamelogLenAtSnapshot": 46,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
       "player": "Demarcus Robinson",
       "stat": "Receiving Yards",
       "p25": 12.0,
@@ -5077,51 +4947,6 @@
         "p75": 6.2
       },
       "gamelogLenAtSnapshot": 38,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Rachaad White",
-      "stat": "Receptions",
-      "p25": 1.0,
-      "p50": 2.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 70.6,
-        "p75": 5.9
-      },
-      "gamelogLenAtSnapshot": 41,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Rachaad White",
-      "stat": "Rush Attempts",
-      "p25": 6.0,
-      "p50": 10.0,
-      "p75": 11.0,
-      "shown": {
-        "p25": 64.7,
-        "p50": 47.1,
-        "p75": 23.5
-      },
-      "gamelogLenAtSnapshot": 41,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Rachaad White",
-      "stat": "Rush Yards",
-      "p25": 18.0,
-      "p50": 31.0,
-      "p75": 52.0,
-      "shown": {
-        "p25": 70.6,
-        "p50": 58.8,
-        "p75": 17.6
-      },
-      "gamelogLenAtSnapshot": 41,
       "snapshotDate": "2026-11-19"
     },
     {
@@ -5182,51 +5007,6 @@
         "p75": 35.0
       },
       "gamelogLenAtSnapshot": 39,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Rhamondre Stevenson",
-      "stat": "Receptions",
-      "p25": 1.0,
-      "p50": 2.0,
-      "p75": 3.0,
-      "shown": {
-        "p25": 88.9,
-        "p50": 72.2,
-        "p75": 44.4
-      },
-      "gamelogLenAtSnapshot": 43,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Rhamondre Stevenson",
-      "stat": "Rush Attempts",
-      "p25": 9.0,
-      "p50": 13.0,
-      "p75": 20.0,
-      "shown": {
-        "p25": 50.0,
-        "p50": 27.8,
-        "p75": 5.6
-      },
-      "gamelogLenAtSnapshot": 43,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Rhamondre Stevenson",
-      "stat": "Rush Yards",
-      "p25": 20.0,
-      "p50": 60.0,
-      "p75": 73.0,
-      "shown": {
-        "p25": 72.2,
-        "p50": 22.2,
-        "p75": 11.1
-      },
-      "gamelogLenAtSnapshot": 43,
       "snapshotDate": "2026-11-19"
     },
     {
@@ -5381,51 +5161,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Zach Charbonnet",
-      "stat": "Receptions",
-      "p25": 1.0,
-      "p50": 2.0,
-      "p75": 3.0,
-      "shown": {
-        "p25": 58.8,
-        "p50": 41.2,
-        "p75": 11.8
-      },
-      "gamelogLenAtSnapshot": 37,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Zach Charbonnet",
-      "stat": "Rush Attempts",
-      "p25": 3.0,
-      "p50": 6.0,
-      "p75": 14.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 94.1,
-        "p75": 29.4
-      },
-      "gamelogLenAtSnapshot": 37,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Zach Charbonnet",
-      "stat": "Rush Yards",
-      "p25": 11.0,
-      "p50": 20.0,
-      "p75": 54.0,
-      "shown": {
-        "p25": 94.1,
-        "p50": 94.1,
-        "p75": 17.6
-      },
-      "gamelogLenAtSnapshot": 37,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
       "player": "Denzel Boston",
       "stat": "Receiving Yards",
       "p25": 35.0,
@@ -5467,21 +5202,6 @@
         "p75": 33.3
       },
       "gamelogLenAtSnapshot": 10,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Eli Raridon",
-      "stat": "Receiving Yards",
-      "p25": 11.0,
-      "p50": 21.0,
-      "p75": 49.0,
-      "shown": {
-        "p25": 33.3,
-        "p50": 33.3,
-        "p75": 33.3
-      },
-      "gamelogLenAtSnapshot": 9,
       "snapshotDate": "2026-11-19"
     },
     {
@@ -5542,21 +5262,6 @@
         "p75": 0.0
       },
       "gamelogLenAtSnapshot": 4,
-      "snapshotDate": "2026-11-19"
-    },
-    {
-      "sport": "nfl",
-      "player": "Jadarian Price",
-      "stat": "Rush Yards",
-      "p25": 25.0,
-      "p50": 40.0,
-      "p75": 52.0,
-      "shown": {
-        "p25": 50.0,
-        "p50": 0.0,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 6,
       "snapshotDate": "2026-11-19"
     },
     {
@@ -5741,36 +5446,6 @@
       "snapshotDate": "2026-11-22",
       "marketMargin": null,
       "marketTotal": null
-    },
-    {
-      "sport": "nfl",
-      "player": "Trey McBride",
-      "stat": "Receptions",
-      "p25": 4.0,
-      "p50": 6.0,
-      "p75": 9.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 70.6,
-        "p75": 35.3
-      },
-      "gamelogLenAtSnapshot": 44,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Trey McBride",
-      "stat": "Receiving Yards",
-      "p25": 47.0,
-      "p50": 68.0,
-      "p75": 96.0,
-      "shown": {
-        "p25": 82.4,
-        "p50": 52.9,
-        "p75": 17.6
-      },
-      "gamelogLenAtSnapshot": 44,
-      "snapshotDate": "2026-11-23"
     },
     {
       "sport": "nfl",
@@ -6014,36 +5689,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Tyler Allgeier",
-      "stat": "Rush Attempts",
-      "p25": 6.0,
-      "p50": 8.0,
-      "p75": 11.0,
-      "shown": {
-        "p25": 64.7,
-        "p50": 58.8,
-        "p75": 35.3
-      },
-      "gamelogLenAtSnapshot": 45,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Tyler Allgeier",
-      "stat": "Rush Yards",
-      "p25": 19.0,
-      "p50": 33.0,
-      "p75": 53.0,
-      "shown": {
-        "p25": 58.8,
-        "p50": 35.3,
-        "p75": 17.6
-      },
-      "gamelogLenAtSnapshot": 45,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
       "player": "Jordyn Tyson",
       "stat": "Targets",
       "p25": 7.0,
@@ -6134,66 +5779,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Ladd McConkey",
-      "stat": "Receptions",
-      "p25": 5.0,
-      "p50": 5.0,
-      "p75": 6.0,
-      "shown": {
-        "p25": 35.3,
-        "p50": 35.3,
-        "p75": 23.5
-      },
-      "gamelogLenAtSnapshot": 41,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Ladd McConkey",
-      "stat": "Receiving Yards",
-      "p25": 46.0,
-      "p50": 70.0,
-      "p75": 97.0,
-      "shown": {
-        "p25": 41.2,
-        "p50": 23.5,
-        "p75": 11.8
-      },
-      "gamelogLenAtSnapshot": 41,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Quentin Johnston",
-      "stat": "Receptions",
-      "p25": 2.0,
-      "p50": 3.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 92.9,
-        "p50": 78.6,
-        "p75": 35.7
-      },
-      "gamelogLenAtSnapshot": 39,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Quentin Johnston",
-      "stat": "Receiving Yards",
-      "p25": 16.0,
-      "p50": 41.0,
-      "p75": 48.0,
-      "shown": {
-        "p25": 85.7,
-        "p50": 57.1,
-        "p75": 50.0
-      },
-      "gamelogLenAtSnapshot": 39,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
       "player": "Tre Tucker",
       "stat": "Receptions",
       "p25": 2.0,
@@ -6220,36 +5805,6 @@
         "p75": 41.2
       },
       "gamelogLenAtSnapshot": 45,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "David Njoku",
-      "stat": "Receptions",
-      "p25": 4.0,
-      "p50": 5.0,
-      "p75": 8.0,
-      "shown": {
-        "p25": 36.4,
-        "p50": 18.2,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 25,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "David Njoku",
-      "stat": "Receiving Yards",
-      "p25": 30.0,
-      "p50": 44.0,
-      "p75": 63.0,
-      "shown": {
-        "p25": 45.5,
-        "p50": 9.1,
-        "p75": 9.1
-      },
-      "gamelogLenAtSnapshot": 25,
       "snapshotDate": "2026-11-23"
     },
     {
@@ -6449,111 +6004,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Keenan Allen",
-      "stat": "Receptions",
-      "p25": 3.0,
-      "p50": 4.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 83.3,
-        "p50": 72.2,
-        "p75": 50.0
-      },
-      "gamelogLenAtSnapshot": 43,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Keenan Allen",
-      "stat": "Receiving Yards",
-      "p25": 29.0,
-      "p50": 39.0,
-      "p75": 58.0,
-      "shown": {
-        "p25": 72.2,
-        "p50": 50.0,
-        "p75": 27.8
-      },
-      "gamelogLenAtSnapshot": 43,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Deebo Samuel Sr.",
-      "stat": "Receptions",
-      "p25": 2.0,
-      "p50": 3.0,
-      "p75": 4.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 81.2,
-        "p75": 62.5
-      },
-      "gamelogLenAtSnapshot": 37,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Deebo Samuel Sr.",
-      "stat": "Receiving Yards",
-      "p25": 20.0,
-      "p50": 38.0,
-      "p75": 68.0,
-      "shown": {
-        "p25": 81.2,
-        "p50": 56.2,
-        "p75": 31.2
-      },
-      "gamelogLenAtSnapshot": 37,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Mike Evans",
-      "stat": "Receptions",
-      "p25": 3.0,
-      "p50": 5.0,
-      "p75": 8.0,
-      "shown": {
-        "p25": 75.0,
-        "p50": 50.0,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 30,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Mike Evans",
-      "stat": "Receiving Yards",
-      "p25": 51.0,
-      "p50": 69.0,
-      "p75": 93.0,
-      "shown": {
-        "p25": 37.5,
-        "p50": 12.5,
-        "p75": 12.5
-      },
-      "gamelogLenAtSnapshot": 30,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "George Kittle",
-      "stat": "Receiving Yards",
-      "p25": 51.0,
-      "p50": 64.0,
-      "p75": 99.0,
-      "shown": {
-        "p25": 50.0,
-        "p50": 50.0,
-        "p75": 8.3
-      },
-      "gamelogLenAtSnapshot": 37,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
       "player": "Gavin Bartholomew",
       "stat": "Receptions",
       "p25": 1.0,
@@ -6584,36 +6034,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Kaelon Black",
-      "stat": "Rush Attempts",
-      "p25": 6.0,
-      "p50": 7.0,
-      "p75": 10.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 66.7,
-        "p75": 66.7
-      },
-      "gamelogLenAtSnapshot": 10,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Kaelon Black",
-      "stat": "Rush Yards",
-      "p25": 16.0,
-      "p50": 25.0,
-      "p75": 48.0,
-      "shown": {
-        "p25": 66.7,
-        "p50": 66.7,
-        "p75": 66.7
-      },
-      "gamelogLenAtSnapshot": 10,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
       "player": "Brock Purdy",
       "stat": "Passing Yards",
       "p25": 221.0,
@@ -6625,21 +6045,6 @@
         "p75": 0.0
       },
       "gamelogLenAtSnapshot": 36,
-      "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Mac Jones",
-      "stat": "Passing Yards",
-      "p25": 117.0,
-      "p50": 197.0,
-      "p75": 232.0,
-      "shown": {
-        "p25": 88.9,
-        "p50": 66.7,
-        "p75": 66.7
-      },
-      "gamelogLenAtSnapshot": 20,
       "snapshotDate": "2026-11-23"
     },
     {
@@ -6670,66 +6075,6 @@
         "p75": 20.0
       },
       "gamelogLenAtSnapshot": 37,
-      "snapshotDate": "2026-11-24"
-    },
-    {
-      "sport": "nfl",
-      "player": "Stefon Diggs",
-      "stat": "Receptions",
-      "p25": 5.0,
-      "p50": 5.0,
-      "p75": 6.0,
-      "shown": {
-        "p25": 42.9,
-        "p50": 42.9,
-        "p75": 33.3
-      },
-      "gamelogLenAtSnapshot": 38,
-      "snapshotDate": "2026-11-24"
-    },
-    {
-      "sport": "nfl",
-      "player": "Stefon Diggs",
-      "stat": "Receiving Yards",
-      "p25": 36.0,
-      "p50": 73.0,
-      "p75": 81.0,
-      "shown": {
-        "p25": 57.1,
-        "p50": 23.8,
-        "p75": 23.8
-      },
-      "gamelogLenAtSnapshot": 38,
-      "snapshotDate": "2026-11-24"
-    },
-    {
-      "sport": "nfl",
-      "player": "Antonio Williams",
-      "stat": "Receiving Yards",
-      "p25": 22.0,
-      "p50": 31.0,
-      "p75": 52.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 66.7,
-        "p75": 33.3
-      },
-      "gamelogLenAtSnapshot": 10,
-      "snapshotDate": "2026-11-24"
-    },
-    {
-      "sport": "nfl",
-      "player": "Jayden Daniels",
-      "stat": "Passing Yards",
-      "p25": 205.0,
-      "p50": 230.0,
-      "p75": 260.0,
-      "shown": {
-        "p25": 42.9,
-        "p50": 28.6,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 35,
       "snapshotDate": "2026-11-24"
     },
     {
@@ -9782,6 +9127,722 @@
       },
       "gamelogLenAtSnapshot": 3,
       "snapshotDate": "2026-11-29"
+    },
+    {
+      "sport": "nfl",
+      "player": "Jaxon Smith-Njigba",
+      "stat": "Receptions",
+      "p25": 4.0,
+      "p50": 5.0,
+      "p75": 8.0,
+      "shown": {
+        "p25": 90.0,
+        "p50": 80.0,
+        "p75": 55.0
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Jaxon Smith-Njigba",
+      "stat": "Receiving Yards",
+      "p25": 39.0,
+      "p50": 69.0,
+      "p75": 83.0,
+      "shown": {
+        "p25": 85.0,
+        "p50": 85.0,
+        "p75": 75.0
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Trey McBride",
+      "stat": "Receptions",
+      "p25": 4.0,
+      "p50": 6.0,
+      "p75": 9.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 70.6,
+        "p75": 35.3
+      },
+      "gamelogLenAtSnapshot": 45,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Trey McBride",
+      "stat": "Receiving Yards",
+      "p25": 47.0,
+      "p50": 68.0,
+      "p75": 96.0,
+      "shown": {
+        "p25": 82.4,
+        "p50": 52.9,
+        "p75": 17.6
+      },
+      "gamelogLenAtSnapshot": 45,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Keenan Allen",
+      "stat": "Receptions",
+      "p25": 3.0,
+      "p50": 4.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 83.3,
+        "p50": 72.2,
+        "p75": 50.0
+      },
+      "gamelogLenAtSnapshot": 44,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Keenan Allen",
+      "stat": "Receiving Yards",
+      "p25": 29.0,
+      "p50": 39.0,
+      "p75": 58.0,
+      "shown": {
+        "p25": 72.2,
+        "p50": 50.0,
+        "p75": 27.8
+      },
+      "gamelogLenAtSnapshot": 44,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Ladd McConkey",
+      "stat": "Receptions",
+      "p25": 5.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "shown": {
+        "p25": 35.3,
+        "p50": 35.3,
+        "p75": 23.5
+      },
+      "gamelogLenAtSnapshot": 42,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Ladd McConkey",
+      "stat": "Receiving Yards",
+      "p25": 46.0,
+      "p50": 70.0,
+      "p75": 97.0,
+      "shown": {
+        "p25": 41.2,
+        "p50": 23.5,
+        "p75": 11.8
+      },
+      "gamelogLenAtSnapshot": 42,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Cooper Kupp",
+      "stat": "Receptions",
+      "p25": 3.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "shown": {
+        "p25": 52.6,
+        "p50": 26.3,
+        "p75": 15.8
+      },
+      "gamelogLenAtSnapshot": 44,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Cooper Kupp",
+      "stat": "Receiving Yards",
+      "p25": 29.0,
+      "p50": 55.0,
+      "p75": 89.0,
+      "shown": {
+        "p25": 68.4,
+        "p50": 26.3,
+        "p75": 5.3
+      },
+      "gamelogLenAtSnapshot": 44,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Hunter Henry",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 4.0,
+      "p75": 6.0,
+      "shown": {
+        "p25": 76.2,
+        "p50": 42.9,
+        "p75": 14.3
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Hunter Henry",
+      "stat": "Receiving Yards",
+      "p25": 17.0,
+      "p50": 40.0,
+      "p75": 57.0,
+      "shown": {
+        "p25": 76.2,
+        "p50": 47.6,
+        "p75": 23.8
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Stefon Diggs",
+      "stat": "Receptions",
+      "p25": 5.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "shown": {
+        "p25": 42.9,
+        "p50": 42.9,
+        "p75": 33.3
+      },
+      "gamelogLenAtSnapshot": 39,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Stefon Diggs",
+      "stat": "Receiving Yards",
+      "p25": 36.0,
+      "p50": 73.0,
+      "p75": 81.0,
+      "shown": {
+        "p25": 57.1,
+        "p50": 23.8,
+        "p75": 23.8
+      },
+      "gamelogLenAtSnapshot": 39,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Quentin Johnston",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 3.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 92.9,
+        "p50": 78.6,
+        "p75": 35.7
+      },
+      "gamelogLenAtSnapshot": 40,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Quentin Johnston",
+      "stat": "Receiving Yards",
+      "p25": 16.0,
+      "p50": 41.0,
+      "p75": 48.0,
+      "shown": {
+        "p25": 85.7,
+        "p50": 57.1,
+        "p75": 50.0
+      },
+      "gamelogLenAtSnapshot": 40,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Deebo Samuel Sr.",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 3.0,
+      "p75": 4.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 81.2,
+        "p75": 62.5
+      },
+      "gamelogLenAtSnapshot": 38,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Deebo Samuel Sr.",
+      "stat": "Receiving Yards",
+      "p25": 20.0,
+      "p50": 38.0,
+      "p75": 68.0,
+      "shown": {
+        "p25": 81.2,
+        "p50": 56.2,
+        "p75": 31.2
+      },
+      "gamelogLenAtSnapshot": 38,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Mike Evans",
+      "stat": "Receptions",
+      "p25": 3.0,
+      "p50": 5.0,
+      "p75": 8.0,
+      "shown": {
+        "p25": 75.0,
+        "p50": 50.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 31,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Mike Evans",
+      "stat": "Receiving Yards",
+      "p25": 51.0,
+      "p50": 69.0,
+      "p75": 93.0,
+      "shown": {
+        "p25": 37.5,
+        "p50": 12.5,
+        "p75": 12.5
+      },
+      "gamelogLenAtSnapshot": 31,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "George Kittle",
+      "stat": "Receiving Yards",
+      "p25": 51.0,
+      "p50": 64.0,
+      "p75": 99.0,
+      "shown": {
+        "p25": 50.0,
+        "p50": 50.0,
+        "p75": 8.3
+      },
+      "gamelogLenAtSnapshot": 38,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "David Njoku",
+      "stat": "Receptions",
+      "p25": 4.0,
+      "p50": 5.0,
+      "p75": 8.0,
+      "shown": {
+        "p25": 36.4,
+        "p50": 18.2,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 26,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "David Njoku",
+      "stat": "Receiving Yards",
+      "p25": 30.0,
+      "p50": 44.0,
+      "p75": 63.0,
+      "shown": {
+        "p25": 45.5,
+        "p50": 9.1,
+        "p75": 9.1
+      },
+      "gamelogLenAtSnapshot": 26,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "DeMario Douglas",
+      "stat": "Receptions",
+      "p25": 3.0,
+      "p50": 4.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 30.0,
+        "p50": 10.0,
+        "p75": 5.0
+      },
+      "gamelogLenAtSnapshot": 47,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "DeMario Douglas",
+      "stat": "Receiving Yards",
+      "p25": 14.0,
+      "p50": 34.0,
+      "p75": 59.0,
+      "shown": {
+        "p25": 60.0,
+        "p50": 40.0,
+        "p75": 10.0
+      },
+      "gamelogLenAtSnapshot": 47,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Rachaad White",
+      "stat": "Receptions",
+      "p25": 1.0,
+      "p50": 2.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 70.6,
+        "p75": 5.9
+      },
+      "gamelogLenAtSnapshot": 42,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Rachaad White",
+      "stat": "Rush Attempts",
+      "p25": 6.0,
+      "p50": 10.0,
+      "p75": 11.0,
+      "shown": {
+        "p25": 64.7,
+        "p50": 47.1,
+        "p75": 23.5
+      },
+      "gamelogLenAtSnapshot": 42,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Rachaad White",
+      "stat": "Rush Yards",
+      "p25": 18.0,
+      "p50": 31.0,
+      "p75": 52.0,
+      "shown": {
+        "p25": 70.6,
+        "p50": 58.8,
+        "p75": 17.6
+      },
+      "gamelogLenAtSnapshot": 42,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Rhamondre Stevenson",
+      "stat": "Receptions",
+      "p25": 1.0,
+      "p50": 2.0,
+      "p75": 3.0,
+      "shown": {
+        "p25": 88.9,
+        "p50": 72.2,
+        "p75": 44.4
+      },
+      "gamelogLenAtSnapshot": 44,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Rhamondre Stevenson",
+      "stat": "Rush Attempts",
+      "p25": 9.0,
+      "p50": 13.0,
+      "p75": 20.0,
+      "shown": {
+        "p25": 50.0,
+        "p50": 27.8,
+        "p75": 5.6
+      },
+      "gamelogLenAtSnapshot": 44,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Rhamondre Stevenson",
+      "stat": "Rush Yards",
+      "p25": 20.0,
+      "p50": 60.0,
+      "p75": 73.0,
+      "shown": {
+        "p25": 72.2,
+        "p50": 22.2,
+        "p75": 11.1
+      },
+      "gamelogLenAtSnapshot": 44,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Zach Charbonnet",
+      "stat": "Receptions",
+      "p25": 1.0,
+      "p50": 2.0,
+      "p75": 3.0,
+      "shown": {
+        "p25": 58.8,
+        "p50": 41.2,
+        "p75": 11.8
+      },
+      "gamelogLenAtSnapshot": 38,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Zach Charbonnet",
+      "stat": "Rush Attempts",
+      "p25": 3.0,
+      "p50": 6.0,
+      "p75": 14.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 94.1,
+        "p75": 29.4
+      },
+      "gamelogLenAtSnapshot": 38,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Zach Charbonnet",
+      "stat": "Rush Yards",
+      "p25": 11.0,
+      "p50": 20.0,
+      "p75": 54.0,
+      "shown": {
+        "p25": 94.1,
+        "p50": 94.1,
+        "p75": 17.6
+      },
+      "gamelogLenAtSnapshot": 38,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Antonio Williams",
+      "stat": "Receiving Yards",
+      "p25": 23.0,
+      "p50": 28.0,
+      "p75": 51.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 100.0,
+        "p75": 33.3
+      },
+      "gamelogLenAtSnapshot": 11,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Tyler Allgeier",
+      "stat": "Rush Attempts",
+      "p25": 6.0,
+      "p50": 8.0,
+      "p75": 11.0,
+      "shown": {
+        "p25": 64.7,
+        "p50": 58.8,
+        "p75": 35.3
+      },
+      "gamelogLenAtSnapshot": 46,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Tyler Allgeier",
+      "stat": "Rush Yards",
+      "p25": 19.0,
+      "p50": 33.0,
+      "p75": 53.0,
+      "shown": {
+        "p25": 58.8,
+        "p50": 35.3,
+        "p75": 17.6
+      },
+      "gamelogLenAtSnapshot": 46,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Jadarian Price",
+      "stat": "Targets",
+      "p25": 2.0,
+      "p50": 3.0,
+      "p75": 4.0,
+      "shown": {
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 7,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Jadarian Price",
+      "stat": "Rush Yards",
+      "p25": 24.0,
+      "p50": 29.0,
+      "p75": 52.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 50.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 7,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Harrison Wallace III",
+      "stat": "Receptions",
+      "p25": 1.0,
+      "p50": 2.0,
+      "p75": 3.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 100.0,
+        "p75": 100.0
+      },
+      "gamelogLenAtSnapshot": 3,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Harrison Wallace III",
+      "stat": "Receiving Yards",
+      "p25": 21.0,
+      "p50": 33.0,
+      "p75": 45.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 0.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 3,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Harrison Wallace III",
+      "stat": "Targets",
+      "p25": 2.0,
+      "p50": 4.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 100.0,
+        "p75": 100.0
+      },
+      "gamelogLenAtSnapshot": 3,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Kaelon Black",
+      "stat": "Rush Attempts",
+      "p25": 6.0,
+      "p50": 7.0,
+      "p75": 11.0,
+      "shown": {
+        "p25": 66.7,
+        "p50": 33.3,
+        "p75": 33.3
+      },
+      "gamelogLenAtSnapshot": 11,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Kaelon Black",
+      "stat": "Rush Yards",
+      "p25": 16.0,
+      "p50": 29.0,
+      "p75": 63.0,
+      "shown": {
+        "p25": 33.3,
+        "p50": 33.3,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 11,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Sam Darnold",
+      "stat": "Passing Yards",
+      "p25": 232.0,
+      "p50": 245.0,
+      "p75": 273.0,
+      "shown": {
+        "p25": 55.0,
+        "p50": 45.0,
+        "p75": 30.0
+      },
+      "gamelogLenAtSnapshot": 46,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Jayden Daniels",
+      "stat": "Passing Yards",
+      "p25": 205.0,
+      "p50": 230.0,
+      "p75": 260.0,
+      "shown": {
+        "p25": 42.9,
+        "p50": 28.6,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 36,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "nfl",
+      "player": "Mac Jones",
+      "stat": "Passing Yards",
+      "p25": 117.0,
+      "p50": 197.0,
+      "p75": 232.0,
+      "shown": {
+        "p25": 88.9,
+        "p50": 66.7,
+        "p75": 66.7
+      },
+      "gamelogLenAtSnapshot": 21,
+      "snapshotDate": "2026-11-30"
+    },
+    {
+      "sport": "cfb",
+      "gameId": 401874049,
+      "homeTeam": "New Mexico",
+      "awayTeam": "North Dakota State",
+      "predictedMargin": 8.3,
+      "predictedTotal": 45.7,
+      "snapshotDate": "2026-11-30",
+      "marketMargin": 6.5,
+      "marketTotal": null
     }
   ],
   "graded": [
@@ -93151,6 +93212,1590 @@
       "snapshotDate": "2026-11-24",
       "gradedDate": "2026-11-29",
       "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Sam Darnold",
+      "stat": "Passing Yards",
+      "line": 232.0,
+      "actual": 211.0,
+      "hit": false,
+      "snapshotDate": "2026-11-03",
+      "gradedDate": "2026-11-30",
+      "shown": null
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Sam Darnold",
+      "stat": "Passing Yards",
+      "line": 245.0,
+      "actual": 211.0,
+      "hit": false,
+      "snapshotDate": "2026-11-03",
+      "gradedDate": "2026-11-30",
+      "shown": null
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Sam Darnold",
+      "stat": "Passing Yards",
+      "line": 273.0,
+      "actual": 211.0,
+      "hit": false,
+      "snapshotDate": "2026-11-03",
+      "gradedDate": "2026-11-30",
+      "shown": null
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Jaxon Smith-Njigba",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 7.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 90.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Jaxon Smith-Njigba",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 7.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 80.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Jaxon Smith-Njigba",
+      "stat": "Receptions",
+      "line": 8.0,
+      "actual": 7.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 55.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Jaxon Smith-Njigba",
+      "stat": "Receiving Yards",
+      "line": 39.0,
+      "actual": 138.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 85.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Jaxon Smith-Njigba",
+      "stat": "Receiving Yards",
+      "line": 69.0,
+      "actual": 138.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 85.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Jaxon Smith-Njigba",
+      "stat": "Receiving Yards",
+      "line": 83.0,
+      "actual": 138.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 75.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Cooper Kupp",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 4.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 52.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Cooper Kupp",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 4.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 26.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Cooper Kupp",
+      "stat": "Receptions",
+      "line": 6.0,
+      "actual": 4.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 15.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Cooper Kupp",
+      "stat": "Receiving Yards",
+      "line": 29.0,
+      "actual": 38.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 68.4
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Cooper Kupp",
+      "stat": "Receiving Yards",
+      "line": 55.0,
+      "actual": 38.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 26.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Cooper Kupp",
+      "stat": "Receiving Yards",
+      "line": 89.0,
+      "actual": 38.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 5.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Hunter Henry",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 5.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 76.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Hunter Henry",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 5.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 42.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Hunter Henry",
+      "stat": "Receptions",
+      "line": 6.0,
+      "actual": 5.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 14.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Hunter Henry",
+      "stat": "Receiving Yards",
+      "line": 17.0,
+      "actual": 38.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 76.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Hunter Henry",
+      "stat": "Receiving Yards",
+      "line": 40.0,
+      "actual": 38.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 47.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Hunter Henry",
+      "stat": "Receiving Yards",
+      "line": 57.0,
+      "actual": 38.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 23.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "DeMario Douglas",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 30.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "DeMario Douglas",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 10.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "DeMario Douglas",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 5.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "DeMario Douglas",
+      "stat": "Receiving Yards",
+      "line": 14.0,
+      "actual": 18.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 60.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "DeMario Douglas",
+      "stat": "Receiving Yards",
+      "line": 34.0,
+      "actual": 18.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 40.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "DeMario Douglas",
+      "stat": "Receiving Yards",
+      "line": 59.0,
+      "actual": 18.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 10.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Rachaad White",
+      "stat": "Receptions",
+      "line": 1.0,
+      "actual": 1.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Rachaad White",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 70.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Rachaad White",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 5.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Rachaad White",
+      "stat": "Rush Attempts",
+      "line": 6.0,
+      "actual": 4.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 64.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Rachaad White",
+      "stat": "Rush Attempts",
+      "line": 10.0,
+      "actual": 4.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 47.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Rachaad White",
+      "stat": "Rush Attempts",
+      "line": 11.0,
+      "actual": 4.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 23.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Rachaad White",
+      "stat": "Rush Yards",
+      "line": 18.0,
+      "actual": 12.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 70.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Rachaad White",
+      "stat": "Rush Yards",
+      "line": 31.0,
+      "actual": 12.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 58.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Rachaad White",
+      "stat": "Rush Yards",
+      "line": 52.0,
+      "actual": 12.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 17.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Rhamondre Stevenson",
+      "stat": "Receptions",
+      "line": 1.0,
+      "actual": 4.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 88.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Rhamondre Stevenson",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 4.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 72.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Rhamondre Stevenson",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 4.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 44.4
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Rhamondre Stevenson",
+      "stat": "Rush Attempts",
+      "line": 9.0,
+      "actual": 18.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Rhamondre Stevenson",
+      "stat": "Rush Attempts",
+      "line": 13.0,
+      "actual": 18.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 27.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Rhamondre Stevenson",
+      "stat": "Rush Attempts",
+      "line": 20.0,
+      "actual": 18.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 5.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Rhamondre Stevenson",
+      "stat": "Rush Yards",
+      "line": 20.0,
+      "actual": 109.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 72.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Rhamondre Stevenson",
+      "stat": "Rush Yards",
+      "line": 60.0,
+      "actual": 109.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 22.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Rhamondre Stevenson",
+      "stat": "Rush Yards",
+      "line": 73.0,
+      "actual": 109.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 11.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Zach Charbonnet",
+      "stat": "Receptions",
+      "line": 1.0,
+      "actual": 3.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 58.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Zach Charbonnet",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 3.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 41.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Zach Charbonnet",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 3.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 11.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Zach Charbonnet",
+      "stat": "Rush Attempts",
+      "line": 3.0,
+      "actual": 15.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Zach Charbonnet",
+      "stat": "Rush Attempts",
+      "line": 6.0,
+      "actual": 15.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 94.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Zach Charbonnet",
+      "stat": "Rush Attempts",
+      "line": 14.0,
+      "actual": 15.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 29.4
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Zach Charbonnet",
+      "stat": "Rush Yards",
+      "line": 11.0,
+      "actual": 58.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 94.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Zach Charbonnet",
+      "stat": "Rush Yards",
+      "line": 20.0,
+      "actual": 58.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 94.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Zach Charbonnet",
+      "stat": "Rush Yards",
+      "line": 54.0,
+      "actual": 58.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 17.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Eli Raridon",
+      "stat": "Receiving Yards",
+      "line": 11.0,
+      "actual": 69.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Eli Raridon",
+      "stat": "Receiving Yards",
+      "line": 21.0,
+      "actual": 69.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Eli Raridon",
+      "stat": "Receiving Yards",
+      "line": 49.0,
+      "actual": 69.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Jadarian Price",
+      "stat": "Rush Yards",
+      "line": 25.0,
+      "actual": 27.0,
+      "hit": true,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Jadarian Price",
+      "stat": "Rush Yards",
+      "line": 40.0,
+      "actual": 27.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Jadarian Price",
+      "stat": "Rush Yards",
+      "line": 52.0,
+      "actual": 27.0,
+      "hit": false,
+      "snapshotDate": "2026-11-19",
+      "gradedDate": "2026-11-30",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Trey McBride",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Trey McBride",
+      "stat": "Receptions",
+      "line": 6.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 70.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Trey McBride",
+      "stat": "Receptions",
+      "line": 9.0,
+      "actual": 6.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 35.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Trey McBride",
+      "stat": "Receiving Yards",
+      "line": 47.0,
+      "actual": 67.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 82.4
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Trey McBride",
+      "stat": "Receiving Yards",
+      "line": 68.0,
+      "actual": 67.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 52.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Trey McBride",
+      "stat": "Receiving Yards",
+      "line": 96.0,
+      "actual": 67.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 17.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Tyler Allgeier",
+      "stat": "Rush Attempts",
+      "line": 6.0,
+      "actual": 21.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 64.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Tyler Allgeier",
+      "stat": "Rush Attempts",
+      "line": 8.0,
+      "actual": 21.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 58.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Tyler Allgeier",
+      "stat": "Rush Attempts",
+      "line": 11.0,
+      "actual": 21.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 35.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Tyler Allgeier",
+      "stat": "Rush Yards",
+      "line": 19.0,
+      "actual": 83.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 58.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Tyler Allgeier",
+      "stat": "Rush Yards",
+      "line": 33.0,
+      "actual": 83.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 35.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Tyler Allgeier",
+      "stat": "Rush Yards",
+      "line": 53.0,
+      "actual": 83.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 17.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Ladd McConkey",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 35.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Ladd McConkey",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 35.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Ladd McConkey",
+      "stat": "Receptions",
+      "line": 6.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 23.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Ladd McConkey",
+      "stat": "Receiving Yards",
+      "line": 46.0,
+      "actual": 38.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 41.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Ladd McConkey",
+      "stat": "Receiving Yards",
+      "line": 70.0,
+      "actual": 38.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 23.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Ladd McConkey",
+      "stat": "Receiving Yards",
+      "line": 97.0,
+      "actual": 38.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 11.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Quentin Johnston",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 92.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Quentin Johnston",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 78.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Quentin Johnston",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 35.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Quentin Johnston",
+      "stat": "Receiving Yards",
+      "line": 16.0,
+      "actual": 22.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 85.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Quentin Johnston",
+      "stat": "Receiving Yards",
+      "line": 41.0,
+      "actual": 22.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 57.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Quentin Johnston",
+      "stat": "Receiving Yards",
+      "line": 48.0,
+      "actual": 22.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "David Njoku",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 36.4
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "David Njoku",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 18.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "David Njoku",
+      "stat": "Receptions",
+      "line": 8.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "David Njoku",
+      "stat": "Receiving Yards",
+      "line": 30.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 45.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "David Njoku",
+      "stat": "Receiving Yards",
+      "line": 44.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 9.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "David Njoku",
+      "stat": "Receiving Yards",
+      "line": 63.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 9.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Keenan Allen",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 83.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Keenan Allen",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 72.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Keenan Allen",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Keenan Allen",
+      "stat": "Receiving Yards",
+      "line": 29.0,
+      "actual": 13.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 72.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Keenan Allen",
+      "stat": "Receiving Yards",
+      "line": 39.0,
+      "actual": 13.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Keenan Allen",
+      "stat": "Receiving Yards",
+      "line": 58.0,
+      "actual": 13.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 27.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Deebo Samuel Sr.",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Deebo Samuel Sr.",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 81.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Deebo Samuel Sr.",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 62.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Deebo Samuel Sr.",
+      "stat": "Receiving Yards",
+      "line": 20.0,
+      "actual": 87.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 81.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Deebo Samuel Sr.",
+      "stat": "Receiving Yards",
+      "line": 38.0,
+      "actual": 87.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 56.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Deebo Samuel Sr.",
+      "stat": "Receiving Yards",
+      "line": 68.0,
+      "actual": 87.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 31.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Mike Evans",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 75.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Mike Evans",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Mike Evans",
+      "stat": "Receptions",
+      "line": 8.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Mike Evans",
+      "stat": "Receiving Yards",
+      "line": 51.0,
+      "actual": 39.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 37.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Mike Evans",
+      "stat": "Receiving Yards",
+      "line": 69.0,
+      "actual": 39.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 12.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Mike Evans",
+      "stat": "Receiving Yards",
+      "line": 93.0,
+      "actual": 39.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 12.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "George Kittle",
+      "stat": "Receiving Yards",
+      "line": 51.0,
+      "actual": 55.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "George Kittle",
+      "stat": "Receiving Yards",
+      "line": 64.0,
+      "actual": 55.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "George Kittle",
+      "stat": "Receiving Yards",
+      "line": 99.0,
+      "actual": 55.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 8.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Kaelon Black",
+      "stat": "Rush Attempts",
+      "line": 6.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Kaelon Black",
+      "stat": "Rush Attempts",
+      "line": 7.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Kaelon Black",
+      "stat": "Rush Attempts",
+      "line": 10.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Kaelon Black",
+      "stat": "Rush Yards",
+      "line": 16.0,
+      "actual": 6.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Kaelon Black",
+      "stat": "Rush Yards",
+      "line": 25.0,
+      "actual": 6.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Kaelon Black",
+      "stat": "Rush Yards",
+      "line": 48.0,
+      "actual": 6.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Mac Jones",
+      "stat": "Passing Yards",
+      "line": 117.0,
+      "actual": 225.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 88.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Mac Jones",
+      "stat": "Passing Yards",
+      "line": 197.0,
+      "actual": 225.0,
+      "hit": true,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Mac Jones",
+      "stat": "Passing Yards",
+      "line": 232.0,
+      "actual": 225.0,
+      "hit": false,
+      "snapshotDate": "2026-11-23",
+      "gradedDate": "2026-11-30",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Stefon Diggs",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 7.0,
+      "hit": true,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 42.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Stefon Diggs",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 7.0,
+      "hit": true,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 42.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Stefon Diggs",
+      "stat": "Receptions",
+      "line": 6.0,
+      "actual": 7.0,
+      "hit": true,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Stefon Diggs",
+      "stat": "Receiving Yards",
+      "line": 36.0,
+      "actual": 66.0,
+      "hit": true,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 57.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Stefon Diggs",
+      "stat": "Receiving Yards",
+      "line": 73.0,
+      "actual": 66.0,
+      "hit": false,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 23.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Stefon Diggs",
+      "stat": "Receiving Yards",
+      "line": 81.0,
+      "actual": 66.0,
+      "hit": false,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 23.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Antonio Williams",
+      "stat": "Receiving Yards",
+      "line": 22.0,
+      "actual": 32.0,
+      "hit": true,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Antonio Williams",
+      "stat": "Receiving Yards",
+      "line": 31.0,
+      "actual": 32.0,
+      "hit": true,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Antonio Williams",
+      "stat": "Receiving Yards",
+      "line": 52.0,
+      "actual": 32.0,
+      "hit": false,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Jayden Daniels",
+      "stat": "Passing Yards",
+      "line": 205.0,
+      "actual": 160.0,
+      "hit": false,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 42.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Jayden Daniels",
+      "stat": "Passing Yards",
+      "line": 230.0,
+      "actual": 160.0,
+      "hit": false,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 28.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Jayden Daniels",
+      "stat": "Passing Yards",
+      "line": 260.0,
+      "actual": 160.0,
+      "hit": false,
+      "snapshotDate": "2026-11-24",
+      "gradedDate": "2026-11-30",
+      "shown": 0.0
     }
   ],
   "summary": {
@@ -93165,18 +94810,18 @@
       "rate": 13.5
     },
     "nfl_p25": {
-      "graded": 2013,
-      "hits": 1344,
-      "rate": 66.8
+      "graded": 2057,
+      "hits": 1372,
+      "rate": 66.7
     },
     "nfl_p50": {
-      "graded": 2013,
-      "hits": 924,
-      "rate": 45.9
+      "graded": 2057,
+      "hits": 942,
+      "rate": 45.8
     },
     "nfl_p75": {
-      "graded": 2013,
-      "hits": 542,
+      "graded": 2057,
+      "hits": 554,
       "rate": 26.9
     }
   }
