@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-01T11:22:57+00:00",
+ "lastRun": "2026-12-01T18:50:46+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,11 +10,11 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 80.0
+       "pct": 86.0
       },
       {
        "name": "CeeDee Lamb",
-       "pct": 10.0
+       "pct": 7.0
       },
       {
        "name": "Christian Watson",
@@ -30,15 +30,15 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 44.0
+       "pct": 49.0
       },
       {
        "name": "Dak Prescott",
-       "pct": 16.0
+       "pct": 20.0
       },
       {
-       "name": "C.J. Stroud",
-       "pct": 15.0
+       "name": "Jordan Love",
+       "pct": 11.0
       }
      ],
      "totalMarkets": 29
@@ -50,7 +50,7 @@
      "options": [
       {
        "name": "Xavier McKinney",
-       "pct": 21.0
+       "pct": 22.0
       },
       {
        "name": "Alex Anzalone",
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-01T11:22:57+00:00",
+   "fetchedAt": "2026-12-01T18:50:46+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -84,21 +84,21 @@
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-01T11:22:57+00:00",
+   "fetchedAt": "2026-12-01T18:50:46+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-01T11:22:57+00:00",
+   "fetchedAt": "2026-12-01T18:50:46+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-01T11:22:57+00:00",
+   "fetchedAt": "2026-12-01T18:50:46+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -124,26 +124,24 @@
      }
     },
     {
-     "ticker": "KXWNBA-27-LV",
-     "name": "Las Vegas",
-     "price": 16.0,
+     "ticker": "KXWNBA-27-ATL",
+     "name": "Atlanta",
+     "price": 17.0,
      "depth": null,
      "flow": {
-      "totalVolume": 55.6,
-      "latestOI": 263.05,
-      "oiChange": 39.46000000000001,
+      "totalVolume": 143.14000000000001,
+      "latestOI": 92.64,
+      "oiChange": 39.46,
       "oiSeries": [
-       223.59,
-       223.59,
-       263.05,
-       263.05,
-       263.05,
-       263.05
+       53.18,
+       92.64,
+       92.64,
+       92.64
       ]
      }
     }
    ],
-   "fetchedAt": "2026-12-01T11:22:57+00:00",
+   "fetchedAt": "2026-12-01T18:50:46+00:00",
    "stale": false
   }
  }
