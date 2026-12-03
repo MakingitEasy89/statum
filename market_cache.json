@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-02T12:32:16+00:00",
+ "lastRun": "2026-12-03T00:06:55+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,7 +10,7 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 85.0
+       "pct": 87.0
       },
       {
        "name": "CeeDee Lamb",
@@ -30,15 +30,15 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 47.0
+       "pct": 45.0
       },
       {
        "name": "Dak Prescott",
-       "pct": 19.0
+       "pct": 20.0
       },
       {
        "name": "C.J. Stroud",
-       "pct": 11.0
+       "pct": 15.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-02T12:32:16+00:00",
+   "fetchedAt": "2026-12-03T00:06:55+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -75,7 +75,7 @@
     "Portland": 1.0,
     "New York": 7.0,
     "Minnesota": 14.0,
-    "Las Vegas": 21.0,
+    "Las Vegas": 16.0,
     "Los Angeles": 1.0,
     "Indiana": 5.0,
     "Houston": 1.0,
@@ -84,21 +84,21 @@
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-02T12:32:16+00:00",
+   "fetchedAt": "2026-12-03T00:06:55+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-02T12:32:16+00:00",
+   "fetchedAt": "2026-12-03T00:06:55+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-02T12:32:16+00:00",
+   "fetchedAt": "2026-12-03T00:06:55+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -162,7 +162,7 @@
     }
    ],
    "fetchedAt": "2026-12-02T12:32:16+00:00",
-   "stale": false
+   "stale": true
   }
  }
 }
