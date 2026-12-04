@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-04T03:06:47+00:00",
+ "lastRun": "2026-12-04T11:27:28+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-04T03:06:47+00:00",
+   "fetchedAt": "2026-12-04T11:27:28+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -79,37 +79,57 @@
     "Los Angeles": 1.0,
     "Indiana": 5.0,
     "Houston": 1.0,
-    "Golden State": 33.0,
+    "Golden State": 35.0,
     "Dallas": 3.0,
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-04T03:06:47+00:00",
+   "fetchedAt": "2026-12-04T11:27:28+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-04T03:06:47+00:00",
+   "fetchedAt": "2026-12-04T11:27:28+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-04T03:06:47+00:00",
+   "fetchedAt": "2026-12-04T11:27:28+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
    "data": [
+    {
+     "ticker": "KXWNBA-27-GS",
+     "name": "Golden State",
+     "price": 35.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 1080.57,
+      "latestOI": 4251.01,
+      "oiChange": 866.3400000000001,
+      "oiSeries": [
+       3384.67,
+       3379.72,
+       3394.33,
+       4215.87,
+       4141.01,
+       4141.01,
+       4251.01
+      ]
+     }
+    },
     {
      "ticker": "KXWNBA-27-ATL",
      "name": "Atlanta",
      "price": 17.0,
      "depth": null,
      "flow": {
-      "totalVolume": 48.72,
+      "totalVolume": 9.26,
       "latestOI": 92.64,
       "oiChange": 0.0,
       "oiSeries": [
@@ -120,9 +140,28 @@
        92.64
       ]
      }
+    },
+    {
+     "ticker": "KXWNBA-27-LV",
+     "name": "Las Vegas",
+     "price": 16.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 25.16,
+      "latestOI": 267.56,
+      "oiChange": 4.509999999999991,
+      "oiSeries": [
+       263.05,
+       263.05,
+       263.05,
+       263.05,
+       267.56,
+       267.56
+      ]
+     }
     }
    ],
-   "fetchedAt": "2026-12-04T03:06:47+00:00",
+   "fetchedAt": "2026-12-04T11:27:28+00:00",
    "stale": false
   }
  }
