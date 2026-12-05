@@ -5266,28 +5266,6 @@
     },
     {
       "sport": "cfb",
-      "gameId": 401869535,
-      "homeTeam": "Liberty",
-      "awayTeam": "Jacksonville State",
-      "predictedMargin": 13.6,
-      "predictedTotal": 51.3,
-      "snapshotDate": "2026-11-22",
-      "marketMargin": null,
-      "marketTotal": null
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401869542,
-      "homeTeam": "Boise State",
-      "awayTeam": "San Diego State",
-      "predictedMargin": 15.6,
-      "predictedTotal": 52.9,
-      "snapshotDate": "2026-11-22",
-      "marketMargin": null,
-      "marketTotal": null
-    },
-    {
-      "sport": "cfb",
       "gameId": 401858318,
       "homeTeam": "Miami",
       "awayTeam": "Wake Forest",
@@ -6453,17 +6431,6 @@
       "snapshotDate": "2026-11-27"
     },
     {
-      "sport": "cfb",
-      "gameId": 401869533,
-      "homeTeam": "Utah",
-      "awayTeam": "Texas Tech",
-      "predictedMargin": 7.3,
-      "predictedTotal": 57.8,
-      "snapshotDate": "2026-11-27",
-      "marketMargin": null,
-      "marketTotal": null
-    },
-    {
       "sport": "nfl",
       "player": "Courtland Sutton",
       "stat": "Receptions",
@@ -6816,17 +6783,6 @@
       "predictedMargin": -4.5,
       "predictedTotal": 48.1,
       "snapshotDate": "2026-11-28",
-      "marketMargin": null,
-      "marketTotal": null
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401869546,
-      "homeTeam": "Georgia Southern",
-      "awayTeam": "Louisiana Tech",
-      "predictedMargin": 3.2,
-      "predictedTotal": 53.6,
-      "snapshotDate": "2026-11-29",
       "marketMargin": null,
       "marketTotal": null
     },
@@ -9202,17 +9158,6 @@
       },
       "gamelogLenAtSnapshot": 21,
       "snapshotDate": "2026-11-30"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401874049,
-      "homeTeam": "New Mexico",
-      "awayTeam": "North Dakota State",
-      "predictedMargin": 8.3,
-      "predictedTotal": 45.7,
-      "snapshotDate": "2026-11-30",
-      "marketMargin": 6.5,
-      "marketTotal": null
     },
     {
       "sport": "nfl",
@@ -96323,18 +96268,139 @@
       "snapshotDate": "2026-11-27",
       "gradedDate": "2026-12-04",
       "shown": 28.6
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Jacksonville State @ Liberty",
+      "stat": "winner",
+      "line": 13.6,
+      "actual": -3,
+      "hit": false,
+      "snapshotDate": "2026-11-22",
+      "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Jacksonville State @ Liberty",
+      "stat": "total_within3",
+      "line": 51.3,
+      "actual": 37,
+      "hit": false,
+      "snapshotDate": "2026-11-22",
+      "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "San Diego State @ Boise State",
+      "stat": "winner",
+      "line": 15.6,
+      "actual": 11,
+      "hit": true,
+      "snapshotDate": "2026-11-22",
+      "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "San Diego State @ Boise State",
+      "stat": "total_within3",
+      "line": 52.9,
+      "actual": 45,
+      "hit": false,
+      "snapshotDate": "2026-11-22",
+      "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Texas Tech @ Utah",
+      "stat": "winner",
+      "line": 7.3,
+      "actual": 1,
+      "hit": true,
+      "snapshotDate": "2026-11-27",
+      "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Texas Tech @ Utah",
+      "stat": "total_within3",
+      "line": 57.8,
+      "actual": 67,
+      "hit": false,
+      "snapshotDate": "2026-11-27",
+      "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Louisiana Tech @ Georgia Southern",
+      "stat": "winner",
+      "line": 3.2,
+      "actual": 24,
+      "hit": true,
+      "snapshotDate": "2026-11-29",
+      "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Louisiana Tech @ Georgia Southern",
+      "stat": "total_within3",
+      "line": 53.6,
+      "actual": 58,
+      "hit": false,
+      "snapshotDate": "2026-11-29",
+      "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "North Dakota State @ New Mexico",
+      "stat": "winner",
+      "line": 8.3,
+      "actual": 3,
+      "hit": true,
+      "snapshotDate": "2026-11-30",
+      "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "North Dakota State @ New Mexico",
+      "stat": "total_within3",
+      "line": 45.7,
+      "actual": 57,
+      "hit": false,
+      "snapshotDate": "2026-11-30",
+      "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "ats",
+      "player": "North Dakota State @ New Mexico",
+      "stat": "ats",
+      "line": 6.5,
+      "actual": 3,
+      "hit": false,
+      "snapshotDate": "2026-11-30",
+      "gradedDate": "2026-12-05"
     }
   ],
   "summary": {
     "cfb_winner": {
-      "graded": 675,
-      "hits": 445,
-      "rate": 65.9
+      "graded": 680,
+      "hits": 449,
+      "rate": 66.0
     },
     "cfb_total_within3": {
-      "graded": 675,
+      "graded": 680,
       "hits": 91,
-      "rate": 13.5
+      "rate": 13.4
     },
     "nfl_p25": {
       "graded": 2099,
@@ -96350,6 +96416,11 @@
       "graded": 2099,
       "hits": 571,
       "rate": 27.2
+    },
+    "cfb_ats": {
+      "graded": 1,
+      "hits": 0,
+      "rate": 0.0
     }
   }
 }

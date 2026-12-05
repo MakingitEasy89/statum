@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-04T22:04:47+00:00",
+ "lastRun": "2026-12-05T10:25:45+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -14,7 +14,7 @@
       },
       {
        "name": "CeeDee Lamb",
-       "pct": 9.0
+       "pct": 8.0
       },
       {
        "name": "Christian Watson",
@@ -34,11 +34,11 @@
       },
       {
        "name": "Dak Prescott",
-       "pct": 16.0
+       "pct": 14.0
       },
       {
        "name": "Jordan Love",
-       "pct": 7.0
+       "pct": 10.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-04T22:04:47+00:00",
+   "fetchedAt": "2026-12-05T10:25:45+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -76,29 +76,29 @@
     "New York": 11.0,
     "Minnesota": 21.0,
     "Las Vegas": 22.0,
-    "Los Angeles": 1.0,
-    "Indiana": 5.0,
+    "Los Angeles": 2.0,
+    "Indiana": 11.0,
     "Houston": 1.0,
     "Golden State": 35.0,
     "Dallas": 3.0,
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-04T22:04:47+00:00",
+   "fetchedAt": "2026-12-05T10:25:45+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-04T22:04:47+00:00",
+   "fetchedAt": "2026-12-05T10:25:45+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-04T22:04:47+00:00",
+   "fetchedAt": "2026-12-05T10:25:45+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -109,17 +109,17 @@
      "price": 35.0,
      "depth": null,
      "flow": {
-      "totalVolume": 1080.57,
-      "latestOI": 4251.01,
-      "oiChange": 866.3400000000001,
+      "totalVolume": 1122.69,
+      "latestOI": 4305.74,
+      "oiChange": 926.02,
       "oiSeries": [
-       3384.67,
        3379.72,
        3394.33,
        4215.87,
        4141.01,
        4141.01,
-       4251.01
+       4251.01,
+       4305.74
       ]
      }
     },
@@ -129,14 +129,14 @@
      "price": 22.0,
      "depth": null,
      "flow": {
-      "totalVolume": 25.16,
+      "totalVolume": 29.47,
       "latestOI": 267.56,
       "oiChange": 4.509999999999991,
       "oiSeries": [
        263.05,
        263.05,
        263.05,
-       263.05,
+       267.56,
        267.56,
        267.56
       ]
@@ -148,7 +148,7 @@
      "price": 21.0,
      "depth": null,
      "flow": {
-      "totalVolume": 0.0,
+      "totalVolume": 4.51,
       "latestOI": 170.05,
       "oiChange": 0.0,
       "oiSeries": [
@@ -161,7 +161,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-04T22:04:47+00:00",
+   "fetchedAt": "2026-12-05T10:25:45+00:00",
    "stale": false
   }
  }
