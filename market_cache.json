@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-05T10:25:45+00:00",
+ "lastRun": "2026-12-05T22:02:14+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,7 +10,7 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 86.0
+       "pct": 85.0
       },
       {
        "name": "CeeDee Lamb",
@@ -30,7 +30,7 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 45.0
+       "pct": 41.0
       },
       {
        "name": "Dak Prescott",
@@ -38,7 +38,7 @@
       },
       {
        "name": "Jordan Love",
-       "pct": 10.0
+       "pct": 13.0
       }
      ],
      "totalMarkets": 29
@@ -50,7 +50,7 @@
      "options": [
       {
        "name": "Xavier McKinney",
-       "pct": 30.0
+       "pct": 84.0
       },
       {
        "name": "Alex Anzalone",
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-05T10:25:45+00:00",
+   "fetchedAt": "2026-12-05T22:02:14+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -79,26 +79,26 @@
     "Los Angeles": 2.0,
     "Indiana": 11.0,
     "Houston": 1.0,
-    "Golden State": 35.0,
+    "Golden State": 28.0,
     "Dallas": 3.0,
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-05T10:25:45+00:00",
+   "fetchedAt": "2026-12-05T22:02:14+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-05T10:25:45+00:00",
+   "fetchedAt": "2026-12-05T22:02:14+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-05T10:25:45+00:00",
+   "fetchedAt": "2026-12-05T22:02:14+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -106,7 +106,7 @@
     {
      "ticker": "KXWNBA-27-GS",
      "name": "Golden State",
-     "price": 35.0,
+     "price": 28.0,
      "depth": null,
      "flow": {
       "totalVolume": 1122.69,
@@ -161,7 +161,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-05T10:25:45+00:00",
+   "fetchedAt": "2026-12-05T22:02:14+00:00",
    "stale": false
   }
  }
