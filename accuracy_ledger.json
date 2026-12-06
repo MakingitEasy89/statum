@@ -5265,17 +5265,6 @@
       "snapshotDate": "2026-11-20"
     },
     {
-      "sport": "cfb",
-      "gameId": 401858318,
-      "homeTeam": "Miami",
-      "awayTeam": "Wake Forest",
-      "predictedMargin": 15.0,
-      "predictedTotal": 54.6,
-      "snapshotDate": "2026-11-22",
-      "marketMargin": null,
-      "marketTotal": null
-    },
-    {
       "sport": "nfl",
       "player": "Juwan Johnson",
       "stat": "Receptions",
@@ -6774,50 +6763,6 @@
       },
       "gamelogLenAtSnapshot": 47,
       "snapshotDate": "2026-11-28"
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401869536,
-      "homeTeam": "Buffalo",
-      "awayTeam": "Toledo",
-      "predictedMargin": -4.5,
-      "predictedTotal": 48.1,
-      "snapshotDate": "2026-11-28",
-      "marketMargin": null,
-      "marketTotal": null
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401869545,
-      "homeTeam": "Georgia",
-      "awayTeam": "Texas",
-      "predictedMargin": 20.1,
-      "predictedTotal": 49.6,
-      "snapshotDate": "2026-11-29",
-      "marketMargin": null,
-      "marketTotal": null
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401869532,
-      "homeTeam": "UTSA",
-      "awayTeam": "North Texas",
-      "predictedMargin": -1.0,
-      "predictedTotal": 64.9,
-      "snapshotDate": "2026-11-29",
-      "marketMargin": null,
-      "marketTotal": null
-    },
-    {
-      "sport": "cfb",
-      "gameId": 401869534,
-      "homeTeam": "UCLA",
-      "awayTeam": "Indiana",
-      "predictedMargin": -16.8,
-      "predictedTotal": 49.2,
-      "snapshotDate": "2026-11-29",
-      "marketMargin": null,
-      "marketTotal": null
     },
     {
       "sport": "nfl",
@@ -96389,18 +96334,128 @@
       "hit": false,
       "snapshotDate": "2026-11-30",
       "gradedDate": "2026-12-05"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Wake Forest @ Miami",
+      "stat": "winner",
+      "line": 15.0,
+      "actual": -3,
+      "hit": false,
+      "snapshotDate": "2026-11-22",
+      "gradedDate": "2026-12-06"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Wake Forest @ Miami",
+      "stat": "total_within3",
+      "line": 54.6,
+      "actual": 65,
+      "hit": false,
+      "snapshotDate": "2026-11-22",
+      "gradedDate": "2026-12-06"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Toledo @ Buffalo",
+      "stat": "winner",
+      "line": -4.5,
+      "actual": -1,
+      "hit": true,
+      "snapshotDate": "2026-11-28",
+      "gradedDate": "2026-12-06"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Toledo @ Buffalo",
+      "stat": "total_within3",
+      "line": 48.1,
+      "actual": 33,
+      "hit": false,
+      "snapshotDate": "2026-11-28",
+      "gradedDate": "2026-12-06"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Texas @ Georgia",
+      "stat": "winner",
+      "line": 20.1,
+      "actual": 17,
+      "hit": true,
+      "snapshotDate": "2026-11-29",
+      "gradedDate": "2026-12-06"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Texas @ Georgia",
+      "stat": "total_within3",
+      "line": 49.6,
+      "actual": 51,
+      "hit": true,
+      "snapshotDate": "2026-11-29",
+      "gradedDate": "2026-12-06"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "North Texas @ UTSA",
+      "stat": "winner",
+      "line": -1.0,
+      "actual": 1,
+      "hit": false,
+      "snapshotDate": "2026-11-29",
+      "gradedDate": "2026-12-06"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "North Texas @ UTSA",
+      "stat": "total_within3",
+      "line": 64.9,
+      "actual": 77,
+      "hit": false,
+      "snapshotDate": "2026-11-29",
+      "gradedDate": "2026-12-06"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Indiana @ UCLA",
+      "stat": "winner",
+      "line": -16.8,
+      "actual": 10,
+      "hit": false,
+      "snapshotDate": "2026-11-29",
+      "gradedDate": "2026-12-06"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Indiana @ UCLA",
+      "stat": "total_within3",
+      "line": 49.2,
+      "actual": 52,
+      "hit": true,
+      "snapshotDate": "2026-11-29",
+      "gradedDate": "2026-12-06"
     }
   ],
   "summary": {
     "cfb_winner": {
-      "graded": 680,
-      "hits": 449,
-      "rate": 66.0
+      "graded": 685,
+      "hits": 451,
+      "rate": 65.8
     },
     "cfb_total_within3": {
-      "graded": 680,
-      "hits": 91,
-      "rate": 13.4
+      "graded": 685,
+      "hits": 93,
+      "rate": 13.6
     },
     "nfl_p25": {
       "graded": 2099,
