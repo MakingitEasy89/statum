@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-06T22:45:37+00:00",
+ "lastRun": "2026-12-07T01:10:58+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,7 +10,7 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 82.0
+       "pct": 86.0
       },
       {
        "name": "CeeDee Lamb",
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-06T22:45:37+00:00",
+   "fetchedAt": "2026-12-07T01:10:58+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -84,21 +84,21 @@
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-06T22:45:37+00:00",
+   "fetchedAt": "2026-12-07T01:10:58+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-06T22:45:37+00:00",
+   "fetchedAt": "2026-12-07T01:10:58+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-06T22:45:37+00:00",
+   "fetchedAt": "2026-12-07T01:10:58+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -160,7 +160,7 @@
     }
    ],
    "fetchedAt": "2026-12-06T22:45:37+00:00",
-   "stale": false
+   "stale": true
   }
  }
 }
