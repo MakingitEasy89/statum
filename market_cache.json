@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-07T04:19:25+00:00",
+ "lastRun": "2026-12-07T11:14:29+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -14,7 +14,7 @@
       },
       {
        "name": "CeeDee Lamb",
-       "pct": 10.0
+       "pct": 13.0
       },
       {
        "name": "Christian Watson",
@@ -30,15 +30,15 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 27.0
+       "pct": 39.0
       },
       {
        "name": "Jordan Love",
-       "pct": 24.0
+       "pct": 19.0
       },
       {
        "name": "Dak Prescott",
-       "pct": 15.0
+       "pct": 18.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-07T04:19:25+00:00",
+   "fetchedAt": "2026-12-07T11:14:29+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -84,21 +84,21 @@
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-07T04:19:25+00:00",
+   "fetchedAt": "2026-12-07T11:14:29+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-07T04:19:25+00:00",
+   "fetchedAt": "2026-12-07T11:14:29+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-07T04:19:25+00:00",
+   "fetchedAt": "2026-12-07T11:14:29+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -109,16 +109,16 @@
      "price": 35.0,
      "depth": null,
      "flow": {
-      "totalVolume": 1106.2,
+      "totalVolume": 1091.59,
       "latestOI": 4297.82,
-      "oiChange": 903.4899999999998,
+      "oiChange": 81.94999999999982,
       "oiSeries": [
-       3394.33,
        4215.87,
        4141.01,
        4141.01,
        4251.01,
        4305.74,
+       4297.82,
        4297.82
       ]
      }
@@ -129,12 +129,13 @@
      "price": 22.0,
      "depth": null,
      "flow": {
-      "totalVolume": 23.29,
+      "totalVolume": 31.29,
       "latestOI": 267.56,
       "oiChange": 4.509999999999991,
       "oiSeries": [
        263.05,
        263.05,
+       267.56,
        267.56,
        267.56,
        267.56
@@ -154,12 +155,13 @@
        170.05,
        170.05,
        170.05,
+       170.05,
        170.05
       ]
      }
     }
    ],
-   "fetchedAt": "2026-12-07T04:19:25+00:00",
+   "fetchedAt": "2026-12-07T11:14:29+00:00",
    "stale": false
   }
  }
