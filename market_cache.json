@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-08T07:26:51+00:00",
+ "lastRun": "2026-12-08T08:07:13+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-08T07:26:51+00:00",
+   "fetchedAt": "2026-12-08T08:07:13+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -84,21 +84,21 @@
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-08T07:26:51+00:00",
+   "fetchedAt": "2026-12-08T08:07:13+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-08T07:26:51+00:00",
+   "fetchedAt": "2026-12-08T08:07:13+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-08T07:26:51+00:00",
+   "fetchedAt": "2026-12-08T08:07:13+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -141,9 +141,28 @@
        267.56
       ]
      }
+    },
+    {
+     "ticker": "KXWNBA-27-MIN",
+     "name": "Minnesota",
+     "price": 21.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 4.51,
+      "latestOI": 170.05,
+      "oiChange": 0.0,
+      "oiSeries": [
+       170.05,
+       170.05,
+       170.05,
+       170.05,
+       170.05,
+       170.05
+      ]
+     }
     }
    ],
-   "fetchedAt": "2026-12-08T07:26:51+00:00",
+   "fetchedAt": "2026-12-08T08:07:13+00:00",
    "stale": false
   }
  }
