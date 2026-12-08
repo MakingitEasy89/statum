@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-07T11:14:29+00:00",
+ "lastRun": "2026-12-08T03:37:58+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,11 +10,11 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 84.0
+       "pct": 81.0
       },
       {
        "name": "CeeDee Lamb",
-       "pct": 13.0
+       "pct": 16.0
       },
       {
        "name": "Christian Watson",
@@ -30,7 +30,7 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 39.0
+       "pct": 38.0
       },
       {
        "name": "Jordan Love",
@@ -38,7 +38,7 @@
       },
       {
        "name": "Dak Prescott",
-       "pct": 18.0
+       "pct": 14.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-07T11:14:29+00:00",
+   "fetchedAt": "2026-12-08T03:37:58+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -79,26 +79,26 @@
     "Los Angeles": 2.0,
     "Indiana": 11.0,
     "Houston": 1.0,
-    "Golden State": 35.0,
+    "Golden State": 26.0,
     "Dallas": 3.0,
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-07T11:14:29+00:00",
+   "fetchedAt": "2026-12-08T03:37:58+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-07T11:14:29+00:00",
+   "fetchedAt": "2026-12-08T03:37:58+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-07T11:14:29+00:00",
+   "fetchedAt": "2026-12-08T03:37:58+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -106,7 +106,7 @@
     {
      "ticker": "KXWNBA-27-GS",
      "name": "Golden State",
-     "price": 35.0,
+     "price": 26.0,
      "depth": null,
      "flow": {
       "totalVolume": 1091.59,
@@ -161,7 +161,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-07T11:14:29+00:00",
+   "fetchedAt": "2026-12-08T03:37:58+00:00",
    "stale": false
   }
  }
