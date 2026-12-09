@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-08T13:04:28+00:00",
+ "lastRun": "2026-12-09T00:48:57+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,11 +10,11 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 80.0
+       "pct": 81.0
       },
       {
        "name": "CeeDee Lamb",
-       "pct": 13.0
+       "pct": 12.0
       },
       {
        "name": "Christian Watson",
@@ -30,11 +30,11 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 47.0
+       "pct": 46.0
       },
       {
        "name": "Jordan Love",
-       "pct": 19.0
+       "pct": 15.0
       },
       {
        "name": "Patrick Mahomes",
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-08T13:04:28+00:00",
+   "fetchedAt": "2026-12-09T00:48:57+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -79,26 +79,26 @@
     "Los Angeles": 2.0,
     "Indiana": 11.0,
     "Houston": 1.0,
-    "Golden State": 26.0,
+    "Golden State": 36.0,
     "Dallas": 3.0,
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-08T13:04:28+00:00",
+   "fetchedAt": "2026-12-09T00:48:57+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-08T13:04:28+00:00",
+   "fetchedAt": "2026-12-09T00:48:57+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-08T13:04:28+00:00",
+   "fetchedAt": "2026-12-09T00:48:57+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -106,7 +106,7 @@
     {
      "ticker": "KXWNBA-27-GS",
      "name": "Golden State",
-     "price": 26.0,
+     "price": 36.0,
      "depth": null,
      "flow": {
       "totalVolume": 265.05,
@@ -141,9 +141,28 @@
        267.56
       ]
      }
+    },
+    {
+     "ticker": "KXWNBA-27-MIN",
+     "name": "Minnesota",
+     "price": 21.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 4.51,
+      "latestOI": 170.05,
+      "oiChange": 0.0,
+      "oiSeries": [
+       170.05,
+       170.05,
+       170.05,
+       170.05,
+       170.05,
+       170.05
+      ]
+     }
     }
    ],
-   "fetchedAt": "2026-12-08T13:04:28+00:00",
+   "fetchedAt": "2026-12-09T00:48:57+00:00",
    "stale": false
   }
  }
