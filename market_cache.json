@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-10T10:06:28+00:00",
+ "lastRun": "2026-12-10T16:37:45+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -30,7 +30,7 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 41.0
+       "pct": 51.0
       },
       {
        "name": "Jordan Love",
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-10T10:06:28+00:00",
+   "fetchedAt": "2026-12-10T16:37:45+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,25 +85,45 @@
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-10T10:06:28+00:00",
+   "fetchedAt": "2026-12-10T16:37:45+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-10T10:06:28+00:00",
+   "fetchedAt": "2026-12-10T16:37:45+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-10T10:06:28+00:00",
+   "fetchedAt": "2026-12-10T16:37:45+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
    "data": [
+    {
+     "ticker": "KXWNBA-27-GS",
+     "name": "Golden State",
+     "price": 25.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 561.98,
+      "latestOI": 4650.03,
+      "oiChange": 399.0199999999995,
+      "oiSeries": [
+       4251.01,
+       4305.74,
+       4297.82,
+       4297.82,
+       4297.82,
+       4665.82,
+       4650.03
+      ]
+     }
+    },
     {
      "ticker": "KXWNBA-27-LV",
      "name": "Las Vegas",
@@ -122,9 +142,28 @@
        267.56
       ]
      }
+    },
+    {
+     "ticker": "KXWNBA-27-MIN",
+     "name": "Minnesota",
+     "price": 21.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 4.51,
+      "latestOI": 170.05,
+      "oiChange": 0.0,
+      "oiSeries": [
+       170.05,
+       170.05,
+       170.05,
+       170.05,
+       170.05,
+       170.05
+      ]
+     }
     }
    ],
-   "fetchedAt": "2026-12-10T10:06:28+00:00",
+   "fetchedAt": "2026-12-10T16:37:45+00:00",
    "stale": false
   }
  }
