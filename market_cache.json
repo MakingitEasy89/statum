@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-11T11:58:45+00:00",
+ "lastRun": "2026-12-11T17:53:07+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -30,15 +30,15 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 50.0
+       "pct": 48.0
       },
       {
        "name": "Shedeur Sanders",
        "pct": 20.0
       },
       {
-       "name": "Patrick Mahomes",
-       "pct": 8.0
+       "name": "Dak Prescott",
+       "pct": 9.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-11T11:58:45+00:00",
+   "fetchedAt": "2026-12-11T17:53:07+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-11T11:58:45+00:00",
+   "fetchedAt": "2026-12-11T17:53:07+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-11T11:58:45+00:00",
+   "fetchedAt": "2026-12-11T17:53:07+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-11T11:58:45+00:00",
+   "fetchedAt": "2026-12-11T17:53:07+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -125,7 +125,7 @@
     }
    ],
    "fetchedAt": "2026-12-11T11:58:45+00:00",
-   "stale": false
+   "stale": true
   }
  }
 }
