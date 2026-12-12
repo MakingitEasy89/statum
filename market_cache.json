@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-11T17:53:07+00:00",
+ "lastRun": "2026-12-12T07:12:20+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -14,7 +14,7 @@
       },
       {
        "name": "CeeDee Lamb",
-       "pct": 14.0
+       "pct": 15.0
       },
       {
        "name": "Christian Watson",
@@ -30,15 +30,15 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 48.0
+       "pct": 54.0
       },
       {
        "name": "Shedeur Sanders",
        "pct": 20.0
       },
       {
-       "name": "Dak Prescott",
-       "pct": 9.0
+       "name": "Jordan Love",
+       "pct": 14.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-11T17:53:07+00:00",
+   "fetchedAt": "2026-12-12T07:12:20+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -80,37 +80,76 @@
     "Los Angeles": 2.0,
     "Indiana": 11.0,
     "Houston": 1.0,
-    "Golden State": 25.0,
+    "Golden State": 35.0,
     "Dallas": 3.0,
     "Chicago": 1.0,
     "Atlanta": 17.0
    },
-   "fetchedAt": "2026-12-11T17:53:07+00:00",
+   "fetchedAt": "2026-12-12T07:12:20+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-11T17:53:07+00:00",
+   "fetchedAt": "2026-12-12T07:12:20+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-11T17:53:07+00:00",
+   "fetchedAt": "2026-12-12T07:12:20+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
    "data": [
+    {
+     "ticker": "KXWNBA-27-GS",
+     "name": "Golden State",
+     "price": 35.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 410.91,
+      "latestOI": 4663.69,
+      "oiChange": 365.8699999999999,
+      "oiSeries": [
+       4297.82,
+       4297.82,
+       4297.82,
+       4665.82,
+       4650.03,
+       4650.03,
+       4663.69
+      ]
+     }
+    },
+    {
+     "ticker": "KXWNBA-27-LV",
+     "name": "Las Vegas",
+     "price": 22.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 28.0,
+      "latestOI": 267.56,
+      "oiChange": 0.0,
+      "oiSeries": [
+       267.56,
+       267.56,
+       267.56,
+       267.56,
+       267.56,
+       267.56
+      ]
+     }
+    },
     {
      "ticker": "KXWNBA-27-MIN",
      "name": "Minnesota",
      "price": 21.0,
      "depth": null,
      "flow": {
-      "totalVolume": 4.51,
+      "totalVolume": 0.0,
       "latestOI": 170.05,
       "oiChange": 0.0,
       "oiSeries": [
@@ -124,8 +163,8 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-11T11:58:45+00:00",
-   "stale": true
+   "fetchedAt": "2026-12-12T07:12:20+00:00",
+   "stale": false
   }
  }
 }
