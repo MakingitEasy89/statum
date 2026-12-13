@@ -4636,15 +4636,6 @@
       "snapshotDate": "2026-11-02"
     },
     {
-      "sport": "cfb",
-      "gameId": 401862844,
-      "homeTeam": "Army",
-      "awayTeam": "Navy",
-      "predictedMargin": 11.0,
-      "predictedTotal": 54.2,
-      "snapshotDate": "2026-11-08"
-    },
-    {
       "sport": "nfl",
       "player": "Puka Nacua",
       "stat": "Receptions",
@@ -105136,16 +105127,38 @@
       "snapshotDate": "2026-12-07",
       "gradedDate": "2026-12-11",
       "shown": 10.0
+    },
+    {
+      "sport": "cfb",
+      "tranche": "winner",
+      "player": "Navy @ Army",
+      "stat": "winner",
+      "line": 11.0,
+      "actual": 3,
+      "hit": true,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-12-13"
+    },
+    {
+      "sport": "cfb",
+      "tranche": "total_within3",
+      "player": "Navy @ Army",
+      "stat": "total_within3",
+      "line": 54.2,
+      "actual": 51,
+      "hit": false,
+      "snapshotDate": "2026-11-08",
+      "gradedDate": "2026-12-13"
     }
   ],
   "summary": {
     "cfb_winner": {
-      "graded": 685,
-      "hits": 451,
-      "rate": 65.8
+      "graded": 686,
+      "hits": 452,
+      "rate": 65.9
     },
     "cfb_total_within3": {
-      "graded": 685,
+      "graded": 686,
       "hits": 93,
       "rate": 13.6
     },
