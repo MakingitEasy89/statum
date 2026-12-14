@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-14T08:44:39+00:00",
+ "lastRun": "2026-12-14T09:51:39+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-14T08:44:39+00:00",
+   "fetchedAt": "2026-12-14T09:51:39+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 12.0
    },
-   "fetchedAt": "2026-12-14T08:44:39+00:00",
+   "fetchedAt": "2026-12-14T09:51:39+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-14T08:44:39+00:00",
+   "fetchedAt": "2026-12-14T09:51:39+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-14T08:44:39+00:00",
+   "fetchedAt": "2026-12-14T09:51:39+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -125,6 +125,21 @@
      }
     },
     {
+     "ticker": "KXWNBA-27-IND",
+     "name": "Indiana",
+     "price": 25.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 329.94,
+      "latestOI": 354.1,
+      "oiChange": 200.00000000000003,
+      "oiSeries": [
+       154.1,
+       354.1
+      ]
+     }
+    },
+    {
      "ticker": "KXWNBA-27-LV",
      "name": "Las Vegas",
      "price": 16.0,
@@ -145,7 +160,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-14T08:44:39+00:00",
+   "fetchedAt": "2026-12-14T09:51:39+00:00",
    "stale": false
   }
  }
