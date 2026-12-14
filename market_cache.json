@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-14T05:06:22+00:00",
+ "lastRun": "2026-12-14T06:11:36+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -33,11 +33,11 @@
        "pct": 57.0
       },
       {
-       "name": "Kirk Cousins",
-       "pct": 14.0
+       "name": "Dak Prescott",
+       "pct": 27.0
       },
       {
-       "name": "Jordan Love",
+       "name": "Kirk Cousins",
        "pct": 14.0
       }
      ],
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-14T05:06:22+00:00",
+   "fetchedAt": "2026-12-14T06:11:36+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 12.0
    },
-   "fetchedAt": "2026-12-14T05:06:22+00:00",
+   "fetchedAt": "2026-12-14T06:11:36+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-14T05:06:22+00:00",
+   "fetchedAt": "2026-12-14T06:11:36+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-14T05:06:22+00:00",
+   "fetchedAt": "2026-12-14T06:11:36+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -160,7 +160,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-14T05:06:22+00:00",
+   "fetchedAt": "2026-12-14T06:11:36+00:00",
    "stale": false
   }
  }
