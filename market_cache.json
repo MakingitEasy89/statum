@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-15T11:28:51+00:00",
+ "lastRun": "2026-12-15T15:49:04+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -34,7 +34,7 @@
       },
       {
        "name": "Jordan Love",
-       "pct": 16.0
+       "pct": 17.0
       },
       {
        "name": "Kirk Cousins",
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-15T11:28:51+00:00",
+   "fetchedAt": "2026-12-15T15:49:04+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -78,48 +78,32 @@
     "Minnesota": 14.0,
     "Las Vegas": 16.0,
     "Los Angeles": 1.0,
-    "Indiana": 28.0,
+    "Indiana": 24.0,
     "Houston": 1.0,
     "Golden State": 25.0,
     "Dallas": 3.0,
     "Chicago": 1.0,
     "Atlanta": 12.0
    },
-   "fetchedAt": "2026-12-15T11:28:51+00:00",
+   "fetchedAt": "2026-12-15T15:49:04+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-15T11:28:51+00:00",
+   "fetchedAt": "2026-12-15T15:49:04+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-15T11:28:51+00:00",
+   "fetchedAt": "2026-12-15T15:49:04+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
    "data": [
-    {
-     "ticker": "KXWNBA-27-IND",
-     "name": "Indiana",
-     "price": 28.0,
-     "depth": null,
-     "flow": {
-      "totalVolume": 329.94,
-      "latestOI": 354.1,
-      "oiChange": 200.00000000000003,
-      "oiSeries": [
-       154.1,
-       354.1,
-       354.1
-      ]
-     }
-    },
     {
      "ticker": "KXWNBA-27-GS",
      "name": "Golden State",
@@ -137,6 +121,22 @@
        4637.11,
        4638.11,
        4640.11
+      ]
+     }
+    },
+    {
+     "ticker": "KXWNBA-27-IND",
+     "name": "Indiana",
+     "price": 24.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 329.94,
+      "latestOI": 354.1,
+      "oiChange": 200.00000000000003,
+      "oiSeries": [
+       154.1,
+       354.1,
+       354.1
       ]
      }
     },
@@ -161,7 +161,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-15T11:28:51+00:00",
+   "fetchedAt": "2026-12-15T15:49:04+00:00",
    "stale": false
   }
  }
