@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-14T17:06:33+00:00",
+ "lastRun": "2026-12-15T11:28:51+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,11 +10,11 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 87.0
+       "pct": 86.0
       },
       {
        "name": "CeeDee Lamb",
-       "pct": 13.0
+       "pct": 10.0
       },
       {
        "name": "Christian Watson",
@@ -30,11 +30,11 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 52.0
+       "pct": 55.0
       },
       {
        "name": "Jordan Love",
-       "pct": 15.0
+       "pct": 16.0
       },
       {
        "name": "Kirk Cousins",
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-14T17:06:33+00:00",
+   "fetchedAt": "2026-12-15T11:28:51+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -75,59 +75,39 @@
     "Phoenix": 1.0,
     "Portland": 1.0,
     "New York": 5.0,
-    "Minnesota": 15.0,
+    "Minnesota": 14.0,
     "Las Vegas": 16.0,
     "Los Angeles": 1.0,
-    "Indiana": 25.0,
+    "Indiana": 28.0,
     "Houston": 1.0,
-    "Golden State": 33.0,
+    "Golden State": 25.0,
     "Dallas": 3.0,
     "Chicago": 1.0,
     "Atlanta": 12.0
    },
-   "fetchedAt": "2026-12-14T17:06:33+00:00",
+   "fetchedAt": "2026-12-15T11:28:51+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-14T17:06:33+00:00",
+   "fetchedAt": "2026-12-15T11:28:51+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-14T17:06:33+00:00",
+   "fetchedAt": "2026-12-15T11:28:51+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
    "data": [
     {
-     "ticker": "KXWNBA-27-GS",
-     "name": "Golden State",
-     "price": 33.0,
-     "depth": null,
-     "flow": {
-      "totalVolume": 435.03,
-      "latestOI": 4638.11,
-      "oiChange": 340.28999999999996,
-      "oiSeries": [
-       4297.82,
-       4665.82,
-       4650.03,
-       4650.03,
-       4663.69,
-       4637.11,
-       4638.11
-      ]
-     }
-    },
-    {
      "ticker": "KXWNBA-27-IND",
      "name": "Indiana",
-     "price": 25.0,
+     "price": 28.0,
      "depth": null,
      "flow": {
       "totalVolume": 329.94,
@@ -135,13 +115,54 @@
       "oiChange": 200.00000000000003,
       "oiSeries": [
        154.1,
+       354.1,
        354.1
+      ]
+     }
+    },
+    {
+     "ticker": "KXWNBA-27-GS",
+     "name": "Golden State",
+     "price": 25.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 432.03,
+      "latestOI": 4640.11,
+      "oiChange": -25.710000000000036,
+      "oiSeries": [
+       4665.82,
+       4650.03,
+       4650.03,
+       4663.69,
+       4637.11,
+       4638.11,
+       4640.11
+      ]
+     }
+    },
+    {
+     "ticker": "KXWNBA-27-LV",
+     "name": "Las Vegas",
+     "price": 16.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 25.0,
+      "latestOI": 272.56,
+      "oiChange": 5.0,
+      "oiSeries": [
+       267.56,
+       267.56,
+       267.56,
+       267.56,
+       272.56,
+       272.56,
+       272.56
       ]
      }
     }
    ],
-   "fetchedAt": "2026-12-14T10:46:54+00:00",
-   "stale": true
+   "fetchedAt": "2026-12-15T11:28:51+00:00",
+   "stale": false
   }
  }
 }
