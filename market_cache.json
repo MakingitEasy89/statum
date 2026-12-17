@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-17T02:07:52+00:00",
+ "lastRun": "2026-12-17T08:17:06+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -30,14 +30,14 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 53.0
+       "pct": 52.0
       },
       {
        "name": "Jordan Love",
-       "pct": 20.0
+       "pct": 22.0
       },
       {
-       "name": "Kirk Cousins",
+       "name": "Dak Prescott",
        "pct": 9.0
       }
      ],
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-17T02:07:52+00:00",
+   "fetchedAt": "2026-12-17T08:17:06+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 12.0
    },
-   "fetchedAt": "2026-12-17T02:07:52+00:00",
+   "fetchedAt": "2026-12-17T08:17:06+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-17T02:07:52+00:00",
+   "fetchedAt": "2026-12-17T08:17:06+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-17T02:07:52+00:00",
+   "fetchedAt": "2026-12-17T08:17:06+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -110,15 +110,15 @@
      "price": 25.0,
      "depth": null,
      "flow": {
-      "totalVolume": 94.03,
+      "totalVolume": 78.24,
       "latestOI": 4640.11,
       "oiChange": -9.920000000000073,
       "oiSeries": [
        4650.03,
-       4650.03,
        4663.69,
        4637.11,
        4638.11,
+       4640.11,
        4640.11,
        4640.11
       ]
@@ -136,10 +136,10 @@
       "oiSeries": [
        267.56,
        267.56,
-       267.56,
        272.56,
        272.56,
        272.56,
+       302.56,
        302.56
       ]
      }
@@ -159,13 +159,12 @@
        170.05,
        170.05,
        170.05,
-       170.05,
        200.05
       ]
      }
     }
    ],
-   "fetchedAt": "2026-12-17T02:07:52+00:00",
+   "fetchedAt": "2026-12-17T08:17:06+00:00",
    "stale": false
   }
  }
