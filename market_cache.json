@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-16T22:18:55+00:00",
+ "lastRun": "2026-12-17T02:07:52+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-16T22:18:55+00:00",
+   "fetchedAt": "2026-12-17T02:07:52+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 12.0
    },
-   "fetchedAt": "2026-12-16T22:18:55+00:00",
+   "fetchedAt": "2026-12-17T02:07:52+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-16T22:18:55+00:00",
+   "fetchedAt": "2026-12-17T02:07:52+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-16T22:18:55+00:00",
+   "fetchedAt": "2026-12-17T02:07:52+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -165,7 +165,7 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-16T22:18:55+00:00",
+   "fetchedAt": "2026-12-17T02:07:52+00:00",
    "stale": false
   }
  }
