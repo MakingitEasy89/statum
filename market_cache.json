@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-18T01:56:34+00:00",
+ "lastRun": "2026-12-18T07:59:59+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -13,11 +13,11 @@
        "pct": 89.0
       },
       {
-       "name": "CeeDee Lamb",
-       "pct": 5.0
+       "name": "Christian Watson",
+       "pct": 4.0
       },
       {
-       "name": "Christian Watson",
+       "name": "CeeDee Lamb",
        "pct": 4.0
       }
      ],
@@ -34,11 +34,11 @@
       },
       {
        "name": "Jordan Love",
-       "pct": 22.0
+       "pct": 21.0
       },
       {
-       "name": "Dak Prescott",
-       "pct": 9.0
+       "name": "Shedeur Sanders",
+       "pct": 6.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-18T01:56:34+00:00",
+   "fetchedAt": "2026-12-18T07:59:59+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -80,26 +80,26 @@
     "Los Angeles": 1.0,
     "Indiana": 11.0,
     "Houston": 1.0,
-    "Golden State": 29.0,
+    "Golden State": 30.0,
     "Dallas": 3.0,
     "Chicago": 1.0,
     "Atlanta": 12.0
    },
-   "fetchedAt": "2026-12-18T01:56:34+00:00",
+   "fetchedAt": "2026-12-18T07:59:59+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-18T01:56:34+00:00",
+   "fetchedAt": "2026-12-18T07:59:59+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-18T01:56:34+00:00",
+   "fetchedAt": "2026-12-18T07:59:59+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -107,20 +107,20 @@
     {
      "ticker": "KXWNBA-27-GS",
      "name": "Golden State",
-     "price": 29.0,
+     "price": 30.0,
      "depth": null,
      "flow": {
-      "totalVolume": 78.24,
-      "latestOI": 4640.11,
-      "oiChange": -9.920000000000073,
+      "totalVolume": 232.52,
+      "latestOI": 4794.39,
+      "oiChange": 130.70000000000073,
       "oiSeries": [
-       4650.03,
        4663.69,
        4637.11,
        4638.11,
        4640.11,
        4640.11,
-       4640.11
+       4640.11,
+       4794.39
       ]
      }
     },
@@ -135,10 +135,10 @@
       "oiChange": 35.0,
       "oiSeries": [
        267.56,
-       267.56,
        272.56,
        272.56,
        272.56,
+       302.56,
        302.56,
        302.56
       ]
@@ -158,13 +158,13 @@
        170.05,
        170.05,
        170.05,
-       170.05,
+       200.05,
        200.05
       ]
      }
     }
    ],
-   "fetchedAt": "2026-12-18T01:56:34+00:00",
+   "fetchedAt": "2026-12-18T07:59:59+00:00",
    "stale": false
   }
  }
