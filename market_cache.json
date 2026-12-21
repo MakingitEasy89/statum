@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-21T00:49:06+00:00",
+ "lastRun": "2026-12-21T02:08:08+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,7 +10,7 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 95.0
+       "pct": 92.0
       },
       {
        "name": "CeeDee Lamb",
@@ -30,7 +30,7 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 52.0
+       "pct": 58.0
       },
       {
        "name": "Jordan Love",
@@ -38,7 +38,7 @@
       },
       {
        "name": "Kirk Cousins",
-       "pct": 16.0
+       "pct": 15.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-21T00:49:06+00:00",
+   "fetchedAt": "2026-12-21T02:08:08+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 16.0
    },
-   "fetchedAt": "2026-12-21T00:49:06+00:00",
+   "fetchedAt": "2026-12-21T02:08:08+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-21T00:49:06+00:00",
+   "fetchedAt": "2026-12-21T02:08:08+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-21T00:49:06+00:00",
+   "fetchedAt": "2026-12-21T02:08:08+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
