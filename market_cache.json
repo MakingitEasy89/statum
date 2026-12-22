@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-22T03:03:08+00:00",
+ "lastRun": "2026-12-22T03:43:31+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -30,15 +30,15 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 56.0
+       "pct": 54.0
       },
       {
        "name": "Jordan Love",
        "pct": 14.0
       },
       {
-       "name": "Kirk Cousins",
-       "pct": 6.0
+       "name": "Bryce Young",
+       "pct": 5.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-22T03:03:08+00:00",
+   "fetchedAt": "2026-12-22T03:43:31+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 16.0
    },
-   "fetchedAt": "2026-12-22T03:03:08+00:00",
+   "fetchedAt": "2026-12-22T03:43:31+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-22T03:03:08+00:00",
+   "fetchedAt": "2026-12-22T03:43:31+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-22T03:03:08+00:00",
+   "fetchedAt": "2026-12-22T03:43:31+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
