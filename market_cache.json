@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-23T20:02:49+00:00",
+ "lastRun": "2026-12-24T01:54:41+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -37,7 +37,7 @@
        "pct": 15.0
       },
       {
-       "name": "Kirk Cousins",
+       "name": "Bryce Young",
        "pct": 8.0
       }
      ],
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-23T20:02:49+00:00",
+   "fetchedAt": "2026-12-24T01:54:41+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,42 +85,41 @@
     "Chicago": 1.0,
     "Atlanta": 16.0
    },
-   "fetchedAt": "2026-12-23T20:02:49+00:00",
+   "fetchedAt": "2026-12-24T01:54:41+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-23T20:02:49+00:00",
+   "fetchedAt": "2026-12-24T01:54:41+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-23T20:02:49+00:00",
+   "fetchedAt": "2026-12-24T01:54:41+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
    "data": [
     {
-     "ticker": "KXWNBA-27-GS",
-     "name": "Golden State",
-     "price": 29.0,
+     "ticker": "KXWNBA-27-MIN",
+     "name": "Minnesota",
+     "price": 19.0,
      "depth": null,
      "flow": {
-      "totalVolume": 7674.58,
-      "latestOI": 6713.66,
-      "oiChange": 2073.55,
+      "totalVolume": 3308.4300000000003,
+      "latestOI": 3439.51,
+      "oiChange": 3239.46,
       "oiSeries": [
-       4640.11,
-       4640.11,
-       4794.39,
-       4794.39,
-       6713.56,
-       6713.56,
-       6713.66
+       200.05,
+       200.05,
+       2936.27,
+       2936.27,
+       2936.27,
+       3439.51
       ]
      }
     },
@@ -130,7 +129,7 @@
      "price": 16.0,
      "depth": null,
      "flow": {
-      "totalVolume": 89.02000000000001,
+      "totalVolume": 59.02,
       "latestOI": 127.64,
       "oiChange": 0.0,
       "oiSeries": [
@@ -145,8 +144,8 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-22T20:29:54+00:00",
-   "stale": true
+   "fetchedAt": "2026-12-24T01:54:41+00:00",
+   "stale": false
   }
  }
 }
