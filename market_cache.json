@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-24T08:33:41+00:00",
+ "lastRun": "2026-12-24T20:02:16+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,7 +10,7 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 98.0
+       "pct": 91.0
       },
       {
        "name": "Christian Watson",
@@ -30,15 +30,15 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 61.0
+       "pct": 60.0
       },
       {
        "name": "Jordan Love",
-       "pct": 15.0
+       "pct": 12.0
       },
       {
        "name": "Bryce Young",
-       "pct": 8.0
+       "pct": 4.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-24T08:33:41+00:00",
+   "fetchedAt": "2026-12-24T20:02:16+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 16.0
    },
-   "fetchedAt": "2026-12-24T08:33:41+00:00",
+   "fetchedAt": "2026-12-24T20:02:16+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-24T08:33:41+00:00",
+   "fetchedAt": "2026-12-24T20:02:16+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-24T08:33:41+00:00",
+   "fetchedAt": "2026-12-24T20:02:16+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
