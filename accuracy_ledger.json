@@ -4792,21 +4792,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Foster Moreau",
-      "stat": "Receptions",
-      "p25": 1.0,
-      "p50": 2.0,
-      "p75": 3.0,
-      "shown": {
-        "p25": 71.4,
-        "p50": 28.6,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 29,
-      "snapshotDate": "2026-11-20"
-    },
-    {
-      "sport": "nfl",
       "player": "Daniel Jones",
       "stat": "Passing Yards",
       "p25": 180.0,
@@ -4954,21 +4939,6 @@
       },
       "gamelogLenAtSnapshot": 31,
       "snapshotDate": "2026-11-23"
-    },
-    {
-      "sport": "nfl",
-      "player": "Dallas Goedert",
-      "stat": "Receiving Yards",
-      "p25": 28.0,
-      "p50": 42.0,
-      "p75": 59.0,
-      "shown": {
-        "p25": 62.5,
-        "p50": 31.2,
-        "p75": 18.8
-      },
-      "gamelogLenAtSnapshot": 39,
-      "snapshotDate": "2026-11-27"
     },
     {
       "sport": "nfl",
@@ -5962,36 +5932,6 @@
     },
     {
       "sport": "nfl",
-      "player": "DeVonta Smith",
-      "stat": "Receptions",
-      "p25": 4.0,
-      "p50": 4.0,
-      "p75": 6.0,
-      "shown": {
-        "p25": 66.7,
-        "p50": 66.7,
-        "p75": 38.9
-      },
-      "gamelogLenAtSnapshot": 44,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "DeVonta Smith",
-      "stat": "Receiving Yards",
-      "p25": 37.0,
-      "p50": 64.0,
-      "p75": 84.0,
-      "shown": {
-        "p25": 77.8,
-        "p50": 33.3,
-        "p75": 22.2
-      },
-      "gamelogLenAtSnapshot": 44,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
       "player": "Rome Odunze",
       "stat": "Receptions",
       "p25": 2.0,
@@ -6123,36 +6063,6 @@
         "p75": 14.3
       },
       "gamelogLenAtSnapshot": 43,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Elijah Moore",
-      "stat": "Receptions",
-      "p25": 2.0,
-      "p50": 3.0,
-      "p75": 6.0,
-      "shown": {
-        "p25": 20.0,
-        "p50": 0.0,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 33,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Elijah Moore",
-      "stat": "Receiving Yards",
-      "p25": 11.0,
-      "p50": 21.0,
-      "p75": 41.0,
-      "shown": {
-        "p25": 40.0,
-        "p50": 30.0,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 33,
       "snapshotDate": "2026-12-20"
     },
     {
@@ -6292,36 +6202,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Makai Lemon",
-      "stat": "Receptions",
-      "p25": 3.0,
-      "p50": 3.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 100.0,
-        "p75": 25.0
-      },
-      "gamelogLenAtSnapshot": 14,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Makai Lemon",
-      "stat": "Receiving Yards",
-      "p25": 15.0,
-      "p50": 28.0,
-      "p75": 53.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 75.0,
-        "p75": 25.0
-      },
-      "gamelogLenAtSnapshot": 14,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
       "player": "Zach Charbonnet",
       "stat": "Receptions",
       "p25": 1.0,
@@ -6408,36 +6288,6 @@
         "p75": 28.6
       },
       "gamelogLenAtSnapshot": 44,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Tank Bigsby",
-      "stat": "Rush Attempts",
-      "p25": 7.0,
-      "p50": 11.0,
-      "p75": 13.0,
-      "shown": {
-        "p25": 25.0,
-        "p50": 16.7,
-        "p75": 16.7
-      },
-      "gamelogLenAtSnapshot": 33,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Tank Bigsby",
-      "stat": "Rush Yards",
-      "p25": 26.0,
-      "p50": 42.0,
-      "p75": 75.0,
-      "shown": {
-        "p25": 41.7,
-        "p50": 25.0,
-        "p75": 16.7
-      },
-      "gamelogLenAtSnapshot": 33,
       "snapshotDate": "2026-12-20"
     },
     {
@@ -6607,36 +6457,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Nico Collins",
-      "stat": "Receptions",
-      "p25": 4.0,
-      "p50": 5.0,
-      "p75": 7.0,
-      "shown": {
-        "p25": 62.5,
-        "p50": 31.2,
-        "p75": 25.0
-      },
-      "gamelogLenAtSnapshot": 42,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Nico Collins",
-      "stat": "Receiving Yards",
-      "p25": 59.0,
-      "p50": 83.0,
-      "p75": 118.0,
-      "shown": {
-        "p25": 56.2,
-        "p50": 37.5,
-        "p75": 12.5
-      },
-      "gamelogLenAtSnapshot": 42,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
       "player": "Zay Flowers",
       "stat": "Receptions",
       "p25": 2.0,
@@ -6772,36 +6592,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Dalton Schultz",
-      "stat": "Receptions",
-      "p25": 2.0,
-      "p50": 3.0,
-      "p75": 4.0,
-      "shown": {
-        "p25": 94.7,
-        "p50": 84.2,
-        "p75": 57.9
-      },
-      "gamelogLenAtSnapshot": 52,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Dalton Schultz",
-      "stat": "Receiving Yards",
-      "p25": 21.0,
-      "p50": 28.0,
-      "p75": 39.0,
-      "shown": {
-        "p25": 84.2,
-        "p50": 73.7,
-        "p75": 52.6
-      },
-      "gamelogLenAtSnapshot": 52,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
       "player": "Chris Olave",
       "stat": "Receptions",
       "p25": 1.0,
@@ -6858,36 +6648,6 @@
         "p75": 41.2
       },
       "gamelogLenAtSnapshot": 48,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Marvin Harrison Jr.",
-      "stat": "Receptions",
-      "p25": 2.0,
-      "p50": 4.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 83.3,
-        "p50": 41.7,
-        "p75": 33.3
-      },
-      "gamelogLenAtSnapshot": 40,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Marvin Harrison Jr.",
-      "stat": "Receiving Yards",
-      "p25": 34.0,
-      "p50": 47.0,
-      "p75": 63.0,
-      "shown": {
-        "p25": 66.7,
-        "p50": 50.0,
-        "p75": 41.7
-      },
-      "gamelogLenAtSnapshot": 40,
       "snapshotDate": "2026-12-20"
     },
     {
@@ -8392,21 +8152,6 @@
     },
     {
       "sport": "nfl",
-      "player": "C.J. Stroud",
-      "stat": "Passing Yards",
-      "p25": 191.0,
-      "p50": 242.0,
-      "p75": 258.0,
-      "shown": {
-        "p25": 75.0,
-        "p50": 37.5,
-        "p75": 18.8
-      },
-      "gamelogLenAtSnapshot": 49,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
       "player": "Jordan Love",
       "stat": "Passing Yards",
       "p25": 193.0,
@@ -9904,6 +9649,261 @@
       },
       "gamelogLenAtSnapshot": 47,
       "snapshotDate": "2026-12-22"
+    },
+    {
+      "sport": "nfl",
+      "player": "Nico Collins",
+      "stat": "Receptions",
+      "p25": 4.0,
+      "p50": 5.0,
+      "p75": 7.0,
+      "shown": {
+        "p25": 62.5,
+        "p50": 31.2,
+        "p75": 25.0
+      },
+      "gamelogLenAtSnapshot": 43,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Nico Collins",
+      "stat": "Receiving Yards",
+      "p25": 59.0,
+      "p50": 83.0,
+      "p75": 118.0,
+      "shown": {
+        "p25": 56.2,
+        "p50": 37.5,
+        "p75": 12.5
+      },
+      "gamelogLenAtSnapshot": 43,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "DeVonta Smith",
+      "stat": "Receptions",
+      "p25": 4.0,
+      "p50": 4.0,
+      "p75": 6.0,
+      "shown": {
+        "p25": 66.7,
+        "p50": 66.7,
+        "p75": 38.9
+      },
+      "gamelogLenAtSnapshot": 45,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "DeVonta Smith",
+      "stat": "Receiving Yards",
+      "p25": 37.0,
+      "p50": 64.0,
+      "p75": 84.0,
+      "shown": {
+        "p25": 77.8,
+        "p50": 33.3,
+        "p75": 22.2
+      },
+      "gamelogLenAtSnapshot": 45,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Dalton Schultz",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 3.0,
+      "p75": 4.0,
+      "shown": {
+        "p25": 94.7,
+        "p50": 84.2,
+        "p75": 57.9
+      },
+      "gamelogLenAtSnapshot": 53,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Dalton Schultz",
+      "stat": "Receiving Yards",
+      "p25": 21.0,
+      "p50": 28.0,
+      "p75": 39.0,
+      "shown": {
+        "p25": 84.2,
+        "p50": 73.7,
+        "p75": 52.6
+      },
+      "gamelogLenAtSnapshot": 53,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Marvin Harrison Jr.",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 4.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 83.3,
+        "p50": 41.7,
+        "p75": 33.3
+      },
+      "gamelogLenAtSnapshot": 41,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Marvin Harrison Jr.",
+      "stat": "Receiving Yards",
+      "p25": 34.0,
+      "p50": 47.0,
+      "p75": 63.0,
+      "shown": {
+        "p25": 66.7,
+        "p50": 50.0,
+        "p75": 41.7
+      },
+      "gamelogLenAtSnapshot": 41,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Dallas Goedert",
+      "stat": "Receiving Yards",
+      "p25": 28.0,
+      "p50": 42.0,
+      "p75": 59.0,
+      "shown": {
+        "p25": 62.5,
+        "p50": 31.2,
+        "p75": 18.8
+      },
+      "gamelogLenAtSnapshot": 40,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Elijah Moore",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 3.0,
+      "p75": 6.0,
+      "shown": {
+        "p25": 20.0,
+        "p50": 0.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 34,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Elijah Moore",
+      "stat": "Receiving Yards",
+      "p25": 11.0,
+      "p50": 21.0,
+      "p75": 41.0,
+      "shown": {
+        "p25": 40.0,
+        "p50": 30.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 34,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Makai Lemon",
+      "stat": "Receptions",
+      "p25": 3.0,
+      "p50": 3.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 100.0,
+        "p75": 20.0
+      },
+      "gamelogLenAtSnapshot": 15,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Makai Lemon",
+      "stat": "Receiving Yards",
+      "p25": 15.0,
+      "p50": 28.0,
+      "p75": 53.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 80.0,
+        "p75": 20.0
+      },
+      "gamelogLenAtSnapshot": 15,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Foster Moreau",
+      "stat": "Receptions",
+      "p25": 1.0,
+      "p50": 2.0,
+      "p75": 3.0,
+      "shown": {
+        "p25": 71.4,
+        "p50": 28.6,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 30,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Tank Bigsby",
+      "stat": "Rush Attempts",
+      "p25": 7.0,
+      "p50": 11.0,
+      "p75": 13.0,
+      "shown": {
+        "p25": 25.0,
+        "p50": 16.7,
+        "p75": 16.7
+      },
+      "gamelogLenAtSnapshot": 34,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "Tank Bigsby",
+      "stat": "Rush Yards",
+      "p25": 26.0,
+      "p50": 42.0,
+      "p75": 75.0,
+      "shown": {
+        "p25": 41.7,
+        "p50": 25.0,
+        "p75": 16.7
+      },
+      "gamelogLenAtSnapshot": 34,
+      "snapshotDate": "2026-12-25"
+    },
+    {
+      "sport": "nfl",
+      "player": "C.J. Stroud",
+      "stat": "Passing Yards",
+      "p25": 191.0,
+      "p50": 242.0,
+      "p75": 258.0,
+      "shown": {
+        "p25": 75.0,
+        "p50": 37.5,
+        "p75": 18.8
+      },
+      "gamelogLenAtSnapshot": 50,
+      "snapshotDate": "2026-12-25"
     }
   ],
   "graded": [
@@ -124054,6 +124054,618 @@
       "snapshotDate": "2026-12-14",
       "gradedDate": "2026-12-22",
       "shown": 28.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Foster Moreau",
+      "stat": "Receptions",
+      "line": 1.0,
+      "actual": 1.0,
+      "hit": true,
+      "snapshotDate": "2026-11-20",
+      "gradedDate": "2026-12-25",
+      "shown": 71.4
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Foster Moreau",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-11-20",
+      "gradedDate": "2026-12-25",
+      "shown": 28.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Foster Moreau",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-11-20",
+      "gradedDate": "2026-12-25",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Dallas Goedert",
+      "stat": "Receiving Yards",
+      "line": 28.0,
+      "actual": 39.0,
+      "hit": true,
+      "snapshotDate": "2026-11-27",
+      "gradedDate": "2026-12-25",
+      "shown": 62.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Dallas Goedert",
+      "stat": "Receiving Yards",
+      "line": 42.0,
+      "actual": 39.0,
+      "hit": false,
+      "snapshotDate": "2026-11-27",
+      "gradedDate": "2026-12-25",
+      "shown": 31.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Dallas Goedert",
+      "stat": "Receiving Yards",
+      "line": 59.0,
+      "actual": 39.0,
+      "hit": false,
+      "snapshotDate": "2026-11-27",
+      "gradedDate": "2026-12-25",
+      "shown": 18.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "DeVonta Smith",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "DeVonta Smith",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "DeVonta Smith",
+      "stat": "Receptions",
+      "line": 6.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 38.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "DeVonta Smith",
+      "stat": "Receiving Yards",
+      "line": 37.0,
+      "actual": 44.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 77.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "DeVonta Smith",
+      "stat": "Receiving Yards",
+      "line": 64.0,
+      "actual": 44.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "DeVonta Smith",
+      "stat": "Receiving Yards",
+      "line": 84.0,
+      "actual": 44.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 22.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Elijah Moore",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 20.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Elijah Moore",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Elijah Moore",
+      "stat": "Receptions",
+      "line": 6.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Elijah Moore",
+      "stat": "Receiving Yards",
+      "line": 11.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 40.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Elijah Moore",
+      "stat": "Receiving Yards",
+      "line": 21.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 30.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Elijah Moore",
+      "stat": "Receiving Yards",
+      "line": 41.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Makai Lemon",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 4.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Makai Lemon",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 4.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Makai Lemon",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 4.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 25.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Makai Lemon",
+      "stat": "Receiving Yards",
+      "line": 15.0,
+      "actual": 34.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Makai Lemon",
+      "stat": "Receiving Yards",
+      "line": 28.0,
+      "actual": 34.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 75.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Makai Lemon",
+      "stat": "Receiving Yards",
+      "line": 53.0,
+      "actual": 34.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 25.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Tank Bigsby",
+      "stat": "Rush Attempts",
+      "line": 7.0,
+      "actual": 12.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 25.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Tank Bigsby",
+      "stat": "Rush Attempts",
+      "line": 11.0,
+      "actual": 12.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 16.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Tank Bigsby",
+      "stat": "Rush Attempts",
+      "line": 13.0,
+      "actual": 12.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 16.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Tank Bigsby",
+      "stat": "Rush Yards",
+      "line": 26.0,
+      "actual": 69.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 41.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Tank Bigsby",
+      "stat": "Rush Yards",
+      "line": 42.0,
+      "actual": 69.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 25.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Tank Bigsby",
+      "stat": "Rush Yards",
+      "line": 75.0,
+      "actual": 69.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 16.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Nico Collins",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 62.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Nico Collins",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 31.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Nico Collins",
+      "stat": "Receptions",
+      "line": 7.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 25.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Nico Collins",
+      "stat": "Receiving Yards",
+      "line": 59.0,
+      "actual": 8.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 56.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Nico Collins",
+      "stat": "Receiving Yards",
+      "line": 83.0,
+      "actual": 8.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 37.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Nico Collins",
+      "stat": "Receiving Yards",
+      "line": 118.0,
+      "actual": 8.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 12.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Dalton Schultz",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 94.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Dalton Schultz",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 84.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Dalton Schultz",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 57.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Dalton Schultz",
+      "stat": "Receiving Yards",
+      "line": 21.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 84.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Dalton Schultz",
+      "stat": "Receiving Yards",
+      "line": 28.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 73.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Dalton Schultz",
+      "stat": "Receiving Yards",
+      "line": 39.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 52.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Marvin Harrison Jr.",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 83.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Marvin Harrison Jr.",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 41.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Marvin Harrison Jr.",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Marvin Harrison Jr.",
+      "stat": "Receiving Yards",
+      "line": 34.0,
+      "actual": 66.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 66.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Marvin Harrison Jr.",
+      "stat": "Receiving Yards",
+      "line": 47.0,
+      "actual": 66.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Marvin Harrison Jr.",
+      "stat": "Receiving Yards",
+      "line": 63.0,
+      "actual": 66.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 41.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "C.J. Stroud",
+      "stat": "Passing Yards",
+      "line": 191.0,
+      "actual": 114.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 75.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "C.J. Stroud",
+      "stat": "Passing Yards",
+      "line": 242.0,
+      "actual": 114.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 37.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "C.J. Stroud",
+      "stat": "Passing Yards",
+      "line": 258.0,
+      "actual": 114.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-25",
+      "shown": 18.8
     }
   ],
   "summary": {
@@ -124068,19 +124680,19 @@
       "rate": 13.6
     },
     "nfl_p25": {
-      "graded": 2861,
-      "hits": 1930,
-      "rate": 67.5
+      "graded": 2878,
+      "hits": 1939,
+      "rate": 67.4
     },
     "nfl_p50": {
-      "graded": 2861,
-      "hits": 1352,
-      "rate": 47.3
+      "graded": 2878,
+      "hits": 1358,
+      "rate": 47.2
     },
     "nfl_p75": {
-      "graded": 2861,
-      "hits": 795,
-      "rate": 27.8
+      "graded": 2878,
+      "hits": 797,
+      "rate": 27.7
     },
     "cfb_ats": {
       "graded": 1,
