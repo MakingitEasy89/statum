@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-25T19:50:42+00:00",
+ "lastRun": "2026-12-26T08:24:25+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -65,7 +65,7 @@
     }
    ],
    "fetchedAt": "2026-12-25T19:50:42+00:00",
-   "stale": false
+   "stale": true
   },
   "wnbaChampKalshi": {
    "data": {
@@ -85,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 16.0
    },
-   "fetchedAt": "2026-12-25T19:50:42+00:00",
+   "fetchedAt": "2026-12-26T08:24:25+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-25T19:50:42+00:00",
+   "fetchedAt": "2026-12-26T08:24:25+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-25T19:50:42+00:00",
+   "fetchedAt": "2026-12-26T08:24:25+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -110,16 +110,17 @@
      "price": 19.0,
      "depth": null,
      "flow": {
-      "totalVolume": 3308.4300000000003,
-      "latestOI": 3439.51,
-      "oiChange": 3239.46,
+      "totalVolume": 3403.4300000000003,
+      "latestOI": 3534.51,
+      "oiChange": 598.2400000000002,
       "oiSeries": [
-       200.05,
-       200.05,
        2936.27,
        2936.27,
        2936.27,
-       3439.51
+       3439.51,
+       3534.51,
+       3534.51,
+       3534.51
       ]
      }
     },
@@ -138,14 +139,13 @@
        127.64,
        127.64,
        127.64,
-       127.64,
        127.64
       ]
      }
     }
    ],
-   "fetchedAt": "2026-12-24T01:54:41+00:00",
-   "stale": true
+   "fetchedAt": "2026-12-26T08:24:25+00:00",
+   "stale": false
   }
  }
 }
