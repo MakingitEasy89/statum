@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-27T20:27:28+00:00",
+ "lastRun": "2026-12-27T23:02:44+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -22,9 +22,49 @@
       }
      ],
      "totalMarkets": 29
+    },
+    {
+     "category": "Passing Yards Leader",
+     "source": "kalshi",
+     "ticker": "KXLEADERNFLPYDS",
+     "options": [
+      {
+       "name": "Jordan Love",
+       "pct": 31.0
+      },
+      {
+       "name": "Joe Burrow",
+       "pct": 24.0
+      },
+      {
+       "name": "Kirk Cousins",
+       "pct": 5.0
+      }
+     ],
+     "totalMarkets": 29
+    },
+    {
+     "category": "Interceptions Leader",
+     "source": "kalshi",
+     "ticker": "KXLEADERNFLINT",
+     "options": [
+      {
+       "name": "Xavier McKinney",
+       "pct": 98.0
+      },
+      {
+       "name": "Alex Anzalone",
+       "pct": 9.0
+      },
+      {
+       "name": "Amani Hooker",
+       "pct": 9.0
+      }
+     ],
+     "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-27T20:27:28+00:00",
+   "fetchedAt": "2026-12-27T23:02:44+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -45,42 +85,42 @@
     "Chicago": 1.0,
     "Atlanta": 16.0
    },
-   "fetchedAt": "2026-12-27T20:27:28+00:00",
+   "fetchedAt": "2026-12-27T23:02:44+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-27T20:27:28+00:00",
+   "fetchedAt": "2026-12-27T23:02:44+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-27T20:27:28+00:00",
+   "fetchedAt": "2026-12-27T23:02:44+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
    "data": [
     {
-     "ticker": "KXWNBA-27-MIN",
-     "name": "Minnesota",
-     "price": 19.0,
+     "ticker": "KXWNBA-27-GS",
+     "name": "Golden State",
+     "price": 24.0,
      "depth": null,
      "flow": {
-      "totalVolume": 3403.4300000000003,
-      "latestOI": 3534.51,
-      "oiChange": 598.2400000000002,
+      "totalVolume": 184.09,
+      "latestOI": 6699.56,
+      "oiChange": -14.0,
       "oiSeries": [
-       2936.27,
-       2936.27,
-       2936.27,
-       3439.51,
-       3534.51,
-       3534.51,
-       3534.51
+       6713.56,
+       6713.66,
+       6713.66,
+       6713.66,
+       6713.66,
+       6699.56,
+       6699.56
       ]
      }
     },
@@ -90,7 +130,7 @@
      "price": 16.0,
      "depth": null,
      "flow": {
-      "totalVolume": 59.02,
+      "totalVolume": 0.0,
       "latestOI": 127.64,
       "oiChange": 0.0,
       "oiSeries": [
@@ -104,8 +144,8 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-26T08:24:25+00:00",
-   "stale": true
+   "fetchedAt": "2026-12-27T23:02:44+00:00",
+   "stale": false
   }
  }
 }
