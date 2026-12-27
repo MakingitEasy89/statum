@@ -1,30 +1,30 @@
 {
- "lastRun": "2026-12-27T18:58:34+00:00",
+ "lastRun": "2026-12-27T20:27:28+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
     {
-     "category": "Passing Yards Leader",
+     "category": "Receiving Yards Leader",
      "source": "kalshi",
-     "ticker": "KXLEADERNFLPYDS",
+     "ticker": "KXLEADERNFLRYDS",
      "options": [
       {
-       "name": "Jordan Love",
-       "pct": 50.0
+       "name": "Jaxon Smith-Njigba",
+       "pct": 97.0
       },
       {
-       "name": "Joe Burrow",
-       "pct": 27.0
+       "name": "CeeDee Lamb",
+       "pct": 5.0
       },
       {
-       "name": "Kirk Cousins",
-       "pct": 21.0
+       "name": "Christian Watson",
+       "pct": 4.0
       }
      ],
      "totalMarkets": 29
     }
    ],
-   "fetchedAt": "2026-12-27T18:58:34+00:00",
+   "fetchedAt": "2026-12-27T20:27:28+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -45,21 +45,21 @@
     "Chicago": 1.0,
     "Atlanta": 16.0
    },
-   "fetchedAt": "2026-12-27T18:58:34+00:00",
+   "fetchedAt": "2026-12-27T20:27:28+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-27T18:58:34+00:00",
+   "fetchedAt": "2026-12-27T20:27:28+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-27T18:58:34+00:00",
+   "fetchedAt": "2026-12-27T20:27:28+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
