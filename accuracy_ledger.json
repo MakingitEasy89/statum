@@ -5467,36 +5467,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Keenan Allen",
-      "stat": "Receptions",
-      "p25": 3.0,
-      "p50": 4.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 83.3,
-        "p50": 72.2,
-        "p75": 50.0
-      },
-      "gamelogLenAtSnapshot": 47,
-      "snapshotDate": "2026-12-18"
-    },
-    {
-      "sport": "nfl",
-      "player": "Keenan Allen",
-      "stat": "Receiving Yards",
-      "p25": 29.0,
-      "p50": 39.0,
-      "p75": 58.0,
-      "shown": {
-        "p25": 72.2,
-        "p50": 50.0,
-        "p75": 27.8
-      },
-      "gamelogLenAtSnapshot": 47,
-      "snapshotDate": "2026-12-18"
-    },
-    {
-      "sport": "nfl",
       "player": "Deebo Samuel Sr.",
       "stat": "Receptions",
       "p25": 2.0,
@@ -5553,81 +5523,6 @@
         "p75": 12.5
       },
       "gamelogLenAtSnapshot": 34,
-      "snapshotDate": "2026-12-18"
-    },
-    {
-      "sport": "nfl",
-      "player": "George Kittle",
-      "stat": "Receiving Yards",
-      "p25": 51.0,
-      "p50": 64.0,
-      "p75": 99.0,
-      "shown": {
-        "p25": 50.0,
-        "p50": 50.0,
-        "p75": 8.3
-      },
-      "gamelogLenAtSnapshot": 41,
-      "snapshotDate": "2026-12-18"
-    },
-    {
-      "sport": "nfl",
-      "player": "Demarcus Robinson",
-      "stat": "Receiving Yards",
-      "p25": 12.0,
-      "p50": 28.0,
-      "p75": 45.0,
-      "shown": {
-        "p25": 62.5,
-        "p50": 37.5,
-        "p75": 6.2
-      },
-      "gamelogLenAtSnapshot": 40,
-      "snapshotDate": "2026-12-18"
-    },
-    {
-      "sport": "nfl",
-      "player": "Kaelon Black",
-      "stat": "Rush Attempts",
-      "p25": 6.0,
-      "p50": 7.0,
-      "p75": 11.0,
-      "shown": {
-        "p25": 75.0,
-        "p50": 25.0,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 14,
-      "snapshotDate": "2026-12-18"
-    },
-    {
-      "sport": "nfl",
-      "player": "Kaelon Black",
-      "stat": "Rush Yards",
-      "p25": 16.0,
-      "p50": 29.0,
-      "p75": 60.0,
-      "shown": {
-        "p25": 75.0,
-        "p50": 50.0,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 14,
-      "snapshotDate": "2026-12-18"
-    },
-    {
-      "sport": "nfl",
-      "player": "Brock Purdy",
-      "stat": "Passing Yards",
-      "p25": 221.0,
-      "p50": 260.0,
-      "p75": 316.0,
-      "shown": {
-        "p25": 54.5,
-        "p50": 54.5,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 39,
       "snapshotDate": "2026-12-18"
     },
     {
@@ -5932,36 +5827,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Calvin Ridley",
-      "stat": "Receptions",
-      "p25": 3.0,
-      "p50": 3.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 42.9,
-        "p50": 42.9,
-        "p75": 14.3
-      },
-      "gamelogLenAtSnapshot": 34,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Calvin Ridley",
-      "stat": "Receiving Yards",
-      "p25": 41.0,
-      "p50": 59.0,
-      "p75": 78.0,
-      "shown": {
-        "p25": 28.6,
-        "p50": 14.3,
-        "p75": 14.3
-      },
-      "gamelogLenAtSnapshot": 34,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
       "player": "Chase Brown",
       "stat": "Receptions",
       "p25": 2.0,
@@ -6217,36 +6082,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Tony Pollard",
-      "stat": "Rush Attempts",
-      "p25": 9.0,
-      "p50": 17.0,
-      "p75": 21.0,
-      "shown": {
-        "p25": 94.1,
-        "p50": 29.4,
-        "p75": 11.8
-      },
-      "gamelogLenAtSnapshot": 47,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
-      "player": "Tony Pollard",
-      "stat": "Rush Yards",
-      "p25": 41.0,
-      "p50": 62.0,
-      "p75": 93.0,
-      "shown": {
-        "p25": 76.5,
-        "p50": 41.2,
-        "p75": 17.6
-      },
-      "gamelogLenAtSnapshot": 47,
-      "snapshotDate": "2026-12-20"
-    },
-    {
-      "sport": "nfl",
       "player": "Austin Hooper",
       "stat": "Receptions",
       "p25": 1.0,
@@ -6472,66 +6307,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Brock Bowers",
-      "stat": "Receptions",
-      "p25": 4.0,
-      "p50": 6.0,
-      "p75": 9.0,
-      "shown": {
-        "p25": 91.7,
-        "p50": 33.3,
-        "p75": 8.3
-      },
-      "gamelogLenAtSnapshot": 39,
-      "snapshotDate": "2026-12-21"
-    },
-    {
-      "sport": "nfl",
-      "player": "Brock Bowers",
-      "stat": "Receiving Yards",
-      "p25": 45.0,
-      "p50": 58.0,
-      "p75": 97.0,
-      "shown": {
-        "p25": 58.3,
-        "p50": 33.3,
-        "p75": 16.7
-      },
-      "gamelogLenAtSnapshot": 39,
-      "snapshotDate": "2026-12-21"
-    },
-    {
-      "sport": "nfl",
-      "player": "Tre Tucker",
-      "stat": "Receptions",
-      "p25": 2.0,
-      "p50": 2.0,
-      "p75": 3.0,
-      "shown": {
-        "p25": 94.1,
-        "p50": 94.1,
-        "p75": 64.7
-      },
-      "gamelogLenAtSnapshot": 48,
-      "snapshotDate": "2026-12-21"
-    },
-    {
-      "sport": "nfl",
-      "player": "Tre Tucker",
-      "stat": "Receiving Yards",
-      "p25": 18.0,
-      "p50": 24.0,
-      "p75": 41.0,
-      "shown": {
-        "p25": 82.4,
-        "p50": 76.5,
-        "p75": 41.2
-      },
-      "gamelogLenAtSnapshot": 48,
-      "snapshotDate": "2026-12-21"
-    },
-    {
-      "sport": "nfl",
       "player": "Javonte Williams",
       "stat": "Receptions",
       "p25": 2.0,
@@ -6592,21 +6367,6 @@
     },
     {
       "sport": "nfl",
-      "player": "Mike Washington Jr.",
-      "stat": "Rush Attempts",
-      "p25": 5.0,
-      "p50": 6.0,
-      "p75": 8.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 100.0,
-        "p75": 100.0
-      },
-      "gamelogLenAtSnapshot": 14,
-      "snapshotDate": "2026-12-21"
-    },
-    {
-      "sport": "nfl",
       "player": "Dak Prescott",
       "stat": "Passing Yards",
       "p25": 178.0,
@@ -6618,21 +6378,6 @@
         "p75": 35.3
       },
       "gamelogLenAtSnapshot": 39,
-      "snapshotDate": "2026-12-21"
-    },
-    {
-      "sport": "nfl",
-      "player": "Fernando Mendoza",
-      "stat": "Passing Yards",
-      "p25": 119.0,
-      "p50": 158.0,
-      "p75": 197.0,
-      "shown": {
-        "p25": 100.0,
-        "p50": 100.0,
-        "p75": 100.0
-      },
-      "gamelogLenAtSnapshot": 6,
       "snapshotDate": "2026-12-21"
     },
     {
@@ -6829,216 +6574,6 @@
       },
       "gamelogLenAtSnapshot": 49,
       "snapshotDate": "2026-12-21"
-    },
-    {
-      "sport": "nfl",
-      "player": "Travis Kelce",
-      "stat": "Receptions",
-      "p25": 4.0,
-      "p50": 5.0,
-      "p75": 7.0,
-      "shown": {
-        "p25": 70.6,
-        "p50": 47.1,
-        "p75": 17.6
-      },
-      "gamelogLenAtSnapshot": 50,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Travis Kelce",
-      "stat": "Receiving Yards",
-      "p25": 28.0,
-      "p50": 45.0,
-      "p75": 84.0,
-      "shown": {
-        "p25": 76.5,
-        "p50": 64.7,
-        "p75": 11.8
-      },
-      "gamelogLenAtSnapshot": 50,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Josh Downs",
-      "stat": "Receptions",
-      "p25": 3.0,
-      "p50": 4.0,
-      "p75": 7.0,
-      "shown": {
-        "p25": 62.5,
-        "p50": 50.0,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 45,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Josh Downs",
-      "stat": "Receiving Yards",
-      "p25": 28.0,
-      "p50": 63.0,
-      "p75": 79.0,
-      "shown": {
-        "p25": 62.5,
-        "p50": 6.2,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 45,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Xavier Worthy",
-      "stat": "Receptions",
-      "p25": 2.0,
-      "p50": 4.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 85.7,
-        "p50": 35.7,
-        "p75": 21.4
-      },
-      "gamelogLenAtSnapshot": 47,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Xavier Worthy",
-      "stat": "Receiving Yards",
-      "p25": 22.0,
-      "p50": 46.0,
-      "p75": 63.0,
-      "shown": {
-        "p25": 78.6,
-        "p50": 35.7,
-        "p75": 7.1
-      },
-      "gamelogLenAtSnapshot": 47,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Kenneth Walker III",
-      "stat": "Receptions",
-      "p25": 2.0,
-      "p50": 4.0,
-      "p75": 5.0,
-      "shown": {
-        "p25": 55.0,
-        "p50": 10.0,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 42,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Kenneth Walker III",
-      "stat": "Receiving Yards",
-      "p25": 15.0,
-      "p50": 28.0,
-      "p75": 36.0,
-      "shown": {
-        "p25": 50.0,
-        "p50": 35.0,
-        "p75": 20.0
-      },
-      "gamelogLenAtSnapshot": 42,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Kenneth Walker III",
-      "stat": "Rush Attempts",
-      "p25": 10.0,
-      "p50": 14.0,
-      "p75": 16.0,
-      "shown": {
-        "p25": 95.0,
-        "p50": 50.0,
-        "p75": 40.0
-      },
-      "gamelogLenAtSnapshot": 42,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Kenneth Walker III",
-      "stat": "Rush Yards",
-      "p25": 31.0,
-      "p50": 49.0,
-      "p75": 74.0,
-      "shown": {
-        "p25": 85.0,
-        "p50": 70.0,
-        "p75": 35.0
-      },
-      "gamelogLenAtSnapshot": 42,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Noah Gray",
-      "stat": "Receptions",
-      "p25": 1.0,
-      "p50": 2.0,
-      "p75": 4.0,
-      "shown": {
-        "p25": 92.3,
-        "p50": 46.2,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 45,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Noah Gray",
-      "stat": "Receiving Yards",
-      "p25": 10.0,
-      "p50": 22.0,
-      "p75": 35.0,
-      "shown": {
-        "p25": 53.8,
-        "p50": 38.5,
-        "p75": 0.0
-      },
-      "gamelogLenAtSnapshot": 45,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Emmett Johnson",
-      "stat": "Receptions",
-      "p25": 1.0,
-      "p50": 2.0,
-      "p75": 3.0,
-      "shown": {
-        "p25": 50.0,
-        "p50": 50.0,
-        "p75": 50.0
-      },
-      "gamelogLenAtSnapshot": 14,
-      "snapshotDate": "2026-12-22"
-    },
-    {
-      "sport": "nfl",
-      "player": "Patrick Mahomes",
-      "stat": "Passing Yards",
-      "p25": 203.0,
-      "p50": 257.0,
-      "p75": 280.0,
-      "shown": {
-        "p25": 78.6,
-        "p50": 64.3,
-        "p75": 28.6
-      },
-      "gamelogLenAtSnapshot": 47,
-      "snapshotDate": "2026-12-22"
     },
     {
       "sport": "nfl",
@@ -9949,6 +9484,471 @@
       },
       "gamelogLenAtSnapshot": 3,
       "snapshotDate": "2026-12-27"
+    },
+    {
+      "sport": "nfl",
+      "player": "Travis Kelce",
+      "stat": "Receptions",
+      "p25": 4.0,
+      "p50": 5.0,
+      "p75": 7.0,
+      "shown": {
+        "p25": 70.6,
+        "p50": 47.1,
+        "p75": 17.6
+      },
+      "gamelogLenAtSnapshot": 51,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Travis Kelce",
+      "stat": "Receiving Yards",
+      "p25": 28.0,
+      "p50": 45.0,
+      "p75": 84.0,
+      "shown": {
+        "p25": 76.5,
+        "p50": 64.7,
+        "p75": 11.8
+      },
+      "gamelogLenAtSnapshot": 51,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Keenan Allen",
+      "stat": "Receptions",
+      "p25": 3.0,
+      "p50": 4.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 83.3,
+        "p50": 72.2,
+        "p75": 50.0
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Keenan Allen",
+      "stat": "Receiving Yards",
+      "p25": 29.0,
+      "p50": 39.0,
+      "p75": 58.0,
+      "shown": {
+        "p25": 72.2,
+        "p50": 50.0,
+        "p75": 27.8
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Brock Bowers",
+      "stat": "Receptions",
+      "p25": 4.0,
+      "p50": 6.0,
+      "p75": 9.0,
+      "shown": {
+        "p25": 91.7,
+        "p50": 33.3,
+        "p75": 8.3
+      },
+      "gamelogLenAtSnapshot": 40,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Brock Bowers",
+      "stat": "Receiving Yards",
+      "p25": 45.0,
+      "p50": 58.0,
+      "p75": 97.0,
+      "shown": {
+        "p25": 58.3,
+        "p50": 33.3,
+        "p75": 16.7
+      },
+      "gamelogLenAtSnapshot": 40,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Josh Downs",
+      "stat": "Receptions",
+      "p25": 3.0,
+      "p50": 4.0,
+      "p75": 7.0,
+      "shown": {
+        "p25": 62.5,
+        "p50": 50.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 46,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Josh Downs",
+      "stat": "Receiving Yards",
+      "p25": 28.0,
+      "p50": 63.0,
+      "p75": 79.0,
+      "shown": {
+        "p25": 62.5,
+        "p50": 6.2,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 46,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Xavier Worthy",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 4.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 85.7,
+        "p50": 35.7,
+        "p75": 21.4
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Xavier Worthy",
+      "stat": "Receiving Yards",
+      "p25": 22.0,
+      "p50": 46.0,
+      "p75": 63.0,
+      "shown": {
+        "p25": 78.6,
+        "p50": 35.7,
+        "p75": 7.1
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Tre Tucker",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 2.0,
+      "p75": 3.0,
+      "shown": {
+        "p25": 94.1,
+        "p50": 94.1,
+        "p75": 64.7
+      },
+      "gamelogLenAtSnapshot": 49,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Tre Tucker",
+      "stat": "Receiving Yards",
+      "p25": 18.0,
+      "p50": 24.0,
+      "p75": 41.0,
+      "shown": {
+        "p25": 82.4,
+        "p50": 76.5,
+        "p75": 41.2
+      },
+      "gamelogLenAtSnapshot": 49,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "George Kittle",
+      "stat": "Receiving Yards",
+      "p25": 51.0,
+      "p50": 64.0,
+      "p75": 99.0,
+      "shown": {
+        "p25": 50.0,
+        "p50": 50.0,
+        "p75": 8.3
+      },
+      "gamelogLenAtSnapshot": 42,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Calvin Ridley",
+      "stat": "Receptions",
+      "p25": 3.0,
+      "p50": 3.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 42.9,
+        "p50": 42.9,
+        "p75": 14.3
+      },
+      "gamelogLenAtSnapshot": 35,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Calvin Ridley",
+      "stat": "Receiving Yards",
+      "p25": 41.0,
+      "p50": 59.0,
+      "p75": 78.0,
+      "shown": {
+        "p25": 28.6,
+        "p50": 14.3,
+        "p75": 14.3
+      },
+      "gamelogLenAtSnapshot": 35,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Demarcus Robinson",
+      "stat": "Receiving Yards",
+      "p25": 12.0,
+      "p50": 28.0,
+      "p75": 45.0,
+      "shown": {
+        "p25": 62.5,
+        "p50": 37.5,
+        "p75": 6.2
+      },
+      "gamelogLenAtSnapshot": 41,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Kenneth Walker III",
+      "stat": "Receptions",
+      "p25": 2.0,
+      "p50": 4.0,
+      "p75": 5.0,
+      "shown": {
+        "p25": 55.0,
+        "p50": 10.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 43,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Kenneth Walker III",
+      "stat": "Receiving Yards",
+      "p25": 15.0,
+      "p50": 28.0,
+      "p75": 36.0,
+      "shown": {
+        "p25": 50.0,
+        "p50": 35.0,
+        "p75": 20.0
+      },
+      "gamelogLenAtSnapshot": 43,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Kenneth Walker III",
+      "stat": "Rush Attempts",
+      "p25": 10.0,
+      "p50": 14.0,
+      "p75": 16.0,
+      "shown": {
+        "p25": 95.0,
+        "p50": 50.0,
+        "p75": 40.0
+      },
+      "gamelogLenAtSnapshot": 43,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Kenneth Walker III",
+      "stat": "Rush Yards",
+      "p25": 31.0,
+      "p50": 49.0,
+      "p75": 74.0,
+      "shown": {
+        "p25": 85.0,
+        "p50": 70.0,
+        "p75": 35.0
+      },
+      "gamelogLenAtSnapshot": 43,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Tony Pollard",
+      "stat": "Rush Attempts",
+      "p25": 9.0,
+      "p50": 17.0,
+      "p75": 21.0,
+      "shown": {
+        "p25": 94.1,
+        "p50": 29.4,
+        "p75": 11.8
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Tony Pollard",
+      "stat": "Rush Yards",
+      "p25": 41.0,
+      "p50": 62.0,
+      "p75": 93.0,
+      "shown": {
+        "p25": 76.5,
+        "p50": 41.2,
+        "p75": 17.6
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Noah Gray",
+      "stat": "Receptions",
+      "p25": 1.0,
+      "p50": 2.0,
+      "p75": 4.0,
+      "shown": {
+        "p25": 92.3,
+        "p50": 46.2,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 46,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Noah Gray",
+      "stat": "Receiving Yards",
+      "p25": 10.0,
+      "p50": 22.0,
+      "p75": 35.0,
+      "shown": {
+        "p25": 53.8,
+        "p50": 38.5,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 46,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Emmett Johnson",
+      "stat": "Receptions",
+      "p25": 1.0,
+      "p50": 2.0,
+      "p75": 3.0,
+      "shown": {
+        "p25": 60.0,
+        "p50": 60.0,
+        "p75": 40.0
+      },
+      "gamelogLenAtSnapshot": 15,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Kaelon Black",
+      "stat": "Rush Attempts",
+      "p25": 6.0,
+      "p50": 7.0,
+      "p75": 11.0,
+      "shown": {
+        "p25": 60.0,
+        "p50": 20.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 15,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Kaelon Black",
+      "stat": "Rush Yards",
+      "p25": 16.0,
+      "p50": 29.0,
+      "p75": 60.0,
+      "shown": {
+        "p25": 60.0,
+        "p50": 40.0,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 15,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Attempts",
+      "p25": 5.0,
+      "p50": 6.0,
+      "p75": 8.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 100.0,
+        "p75": 80.0
+      },
+      "gamelogLenAtSnapshot": 15,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Patrick Mahomes",
+      "stat": "Passing Yards",
+      "p25": 203.0,
+      "p50": 257.0,
+      "p75": 280.0,
+      "shown": {
+        "p25": 78.6,
+        "p50": 64.3,
+        "p75": 28.6
+      },
+      "gamelogLenAtSnapshot": 48,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Brock Purdy",
+      "stat": "Passing Yards",
+      "p25": 221.0,
+      "p50": 260.0,
+      "p75": 316.0,
+      "shown": {
+        "p25": 54.5,
+        "p50": 54.5,
+        "p75": 0.0
+      },
+      "gamelogLenAtSnapshot": 40,
+      "snapshotDate": "2026-12-28"
+    },
+    {
+      "sport": "nfl",
+      "player": "Fernando Mendoza",
+      "stat": "Passing Yards",
+      "p25": 143.0,
+      "p50": 174.0,
+      "p75": 211.0,
+      "shown": {
+        "p25": 100.0,
+        "p50": 100.0,
+        "p75": 100.0
+      },
+      "gamelogLenAtSnapshot": 7,
+      "snapshotDate": "2026-12-28"
     }
   ],
   "graded": [
@@ -131011,6 +131011,1122 @@
       "snapshotDate": "2026-12-22",
       "gradedDate": "2026-12-27",
       "shown": 11.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Keenan Allen",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 7.0,
+      "hit": true,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 83.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Keenan Allen",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 7.0,
+      "hit": true,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 72.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Keenan Allen",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 7.0,
+      "hit": true,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Keenan Allen",
+      "stat": "Receiving Yards",
+      "line": 29.0,
+      "actual": 79.0,
+      "hit": true,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 72.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Keenan Allen",
+      "stat": "Receiving Yards",
+      "line": 39.0,
+      "actual": 79.0,
+      "hit": true,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Keenan Allen",
+      "stat": "Receiving Yards",
+      "line": 58.0,
+      "actual": 79.0,
+      "hit": true,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 27.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "George Kittle",
+      "stat": "Receiving Yards",
+      "line": 51.0,
+      "actual": 27.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "George Kittle",
+      "stat": "Receiving Yards",
+      "line": 64.0,
+      "actual": 27.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "George Kittle",
+      "stat": "Receiving Yards",
+      "line": 99.0,
+      "actual": 27.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 8.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Demarcus Robinson",
+      "stat": "Receiving Yards",
+      "line": 12.0,
+      "actual": 74.0,
+      "hit": true,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 62.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Demarcus Robinson",
+      "stat": "Receiving Yards",
+      "line": 28.0,
+      "actual": 74.0,
+      "hit": true,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 37.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Demarcus Robinson",
+      "stat": "Receiving Yards",
+      "line": 45.0,
+      "actual": 74.0,
+      "hit": true,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 6.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Kaelon Black",
+      "stat": "Rush Attempts",
+      "line": 6.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 75.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Kaelon Black",
+      "stat": "Rush Attempts",
+      "line": 7.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 25.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Kaelon Black",
+      "stat": "Rush Attempts",
+      "line": 11.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Kaelon Black",
+      "stat": "Rush Yards",
+      "line": 16.0,
+      "actual": 10.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 75.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Kaelon Black",
+      "stat": "Rush Yards",
+      "line": 29.0,
+      "actual": 10.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Kaelon Black",
+      "stat": "Rush Yards",
+      "line": 60.0,
+      "actual": 10.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Brock Purdy",
+      "stat": "Passing Yards",
+      "line": 221.0,
+      "actual": 206.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 54.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Brock Purdy",
+      "stat": "Passing Yards",
+      "line": 260.0,
+      "actual": 206.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 54.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Brock Purdy",
+      "stat": "Passing Yards",
+      "line": 316.0,
+      "actual": 206.0,
+      "hit": false,
+      "snapshotDate": "2026-12-18",
+      "gradedDate": "2026-12-28",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Calvin Ridley",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 42.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Calvin Ridley",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 42.9
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Calvin Ridley",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 14.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Calvin Ridley",
+      "stat": "Receiving Yards",
+      "line": 41.0,
+      "actual": 101.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 28.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Calvin Ridley",
+      "stat": "Receiving Yards",
+      "line": 59.0,
+      "actual": 101.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 14.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Calvin Ridley",
+      "stat": "Receiving Yards",
+      "line": 78.0,
+      "actual": 101.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 14.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Tony Pollard",
+      "stat": "Rush Attempts",
+      "line": 9.0,
+      "actual": 19.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 94.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Tony Pollard",
+      "stat": "Rush Attempts",
+      "line": 17.0,
+      "actual": 19.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 29.4
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Tony Pollard",
+      "stat": "Rush Attempts",
+      "line": 21.0,
+      "actual": 19.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 11.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Tony Pollard",
+      "stat": "Rush Yards",
+      "line": 41.0,
+      "actual": 51.0,
+      "hit": true,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 76.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Tony Pollard",
+      "stat": "Rush Yards",
+      "line": 62.0,
+      "actual": 51.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 41.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Tony Pollard",
+      "stat": "Rush Yards",
+      "line": 93.0,
+      "actual": 51.0,
+      "hit": false,
+      "snapshotDate": "2026-12-20",
+      "gradedDate": "2026-12-28",
+      "shown": 17.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Brock Bowers",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 9.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 91.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Brock Bowers",
+      "stat": "Receptions",
+      "line": 6.0,
+      "actual": 9.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Brock Bowers",
+      "stat": "Receptions",
+      "line": 9.0,
+      "actual": 9.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 8.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Brock Bowers",
+      "stat": "Receiving Yards",
+      "line": 45.0,
+      "actual": 99.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 58.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Brock Bowers",
+      "stat": "Receiving Yards",
+      "line": 58.0,
+      "actual": 99.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 33.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Brock Bowers",
+      "stat": "Receiving Yards",
+      "line": 97.0,
+      "actual": 99.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 16.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Tre Tucker",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 94.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Tre Tucker",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 94.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Tre Tucker",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 64.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Tre Tucker",
+      "stat": "Receiving Yards",
+      "line": 18.0,
+      "actual": 8.0,
+      "hit": false,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 82.4
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Tre Tucker",
+      "stat": "Receiving Yards",
+      "line": 24.0,
+      "actual": 8.0,
+      "hit": false,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 76.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Tre Tucker",
+      "stat": "Receiving Yards",
+      "line": 41.0,
+      "actual": 8.0,
+      "hit": false,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 41.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Attempts",
+      "line": 5.0,
+      "actual": 7.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Attempts",
+      "line": 6.0,
+      "actual": 7.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Mike Washington Jr.",
+      "stat": "Rush Attempts",
+      "line": 8.0,
+      "actual": 7.0,
+      "hit": false,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Fernando Mendoza",
+      "stat": "Passing Yards",
+      "line": 119.0,
+      "actual": 241.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Fernando Mendoza",
+      "stat": "Passing Yards",
+      "line": 158.0,
+      "actual": 241.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Fernando Mendoza",
+      "stat": "Passing Yards",
+      "line": 197.0,
+      "actual": 241.0,
+      "hit": true,
+      "snapshotDate": "2026-12-21",
+      "gradedDate": "2026-12-28",
+      "shown": 100.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Travis Kelce",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 70.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Travis Kelce",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 6.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 47.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Travis Kelce",
+      "stat": "Receptions",
+      "line": 7.0,
+      "actual": 6.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 17.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Travis Kelce",
+      "stat": "Receiving Yards",
+      "line": 28.0,
+      "actual": 60.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 76.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Travis Kelce",
+      "stat": "Receiving Yards",
+      "line": 45.0,
+      "actual": 60.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 64.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Travis Kelce",
+      "stat": "Receiving Yards",
+      "line": 84.0,
+      "actual": 60.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 11.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Josh Downs",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 62.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Josh Downs",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Josh Downs",
+      "stat": "Receptions",
+      "line": 7.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Josh Downs",
+      "stat": "Receiving Yards",
+      "line": 28.0,
+      "actual": 42.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 62.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Josh Downs",
+      "stat": "Receiving Yards",
+      "line": 63.0,
+      "actual": 42.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 6.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Josh Downs",
+      "stat": "Receiving Yards",
+      "line": 79.0,
+      "actual": 42.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Xavier Worthy",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 85.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Xavier Worthy",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 35.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Xavier Worthy",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 21.4
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Xavier Worthy",
+      "stat": "Receiving Yards",
+      "line": 22.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 78.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Xavier Worthy",
+      "stat": "Receiving Yards",
+      "line": 46.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 35.7
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Xavier Worthy",
+      "stat": "Receiving Yards",
+      "line": 63.0,
+      "actual": 0.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 7.1
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Kenneth Walker III",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 3.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 55.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Kenneth Walker III",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 10.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Kenneth Walker III",
+      "stat": "Receptions",
+      "line": 5.0,
+      "actual": 3.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Kenneth Walker III",
+      "stat": "Receiving Yards",
+      "line": 15.0,
+      "actual": 16.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Kenneth Walker III",
+      "stat": "Receiving Yards",
+      "line": 28.0,
+      "actual": 16.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 35.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Kenneth Walker III",
+      "stat": "Receiving Yards",
+      "line": 36.0,
+      "actual": 16.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 20.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Kenneth Walker III",
+      "stat": "Rush Attempts",
+      "line": 10.0,
+      "actual": 20.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 95.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Kenneth Walker III",
+      "stat": "Rush Attempts",
+      "line": 14.0,
+      "actual": 20.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Kenneth Walker III",
+      "stat": "Rush Attempts",
+      "line": 16.0,
+      "actual": 20.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 40.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Kenneth Walker III",
+      "stat": "Rush Yards",
+      "line": 31.0,
+      "actual": 65.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 85.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Kenneth Walker III",
+      "stat": "Rush Yards",
+      "line": 49.0,
+      "actual": 65.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 70.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Kenneth Walker III",
+      "stat": "Rush Yards",
+      "line": 74.0,
+      "actual": 65.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 35.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Noah Gray",
+      "stat": "Receptions",
+      "line": 1.0,
+      "actual": 1.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 92.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Noah Gray",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 46.2
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Noah Gray",
+      "stat": "Receptions",
+      "line": 4.0,
+      "actual": 1.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Noah Gray",
+      "stat": "Receiving Yards",
+      "line": 10.0,
+      "actual": 6.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 53.8
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Noah Gray",
+      "stat": "Receiving Yards",
+      "line": 22.0,
+      "actual": 6.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 38.5
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Noah Gray",
+      "stat": "Receiving Yards",
+      "line": 35.0,
+      "actual": 6.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 0.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Emmett Johnson",
+      "stat": "Receptions",
+      "line": 1.0,
+      "actual": 2.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Emmett Johnson",
+      "stat": "Receptions",
+      "line": 2.0,
+      "actual": 2.0,
+      "hit": true,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Emmett Johnson",
+      "stat": "Receptions",
+      "line": 3.0,
+      "actual": 2.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 50.0
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p25",
+      "player": "Patrick Mahomes",
+      "stat": "Passing Yards",
+      "line": 203.0,
+      "actual": 196.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 78.6
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p50",
+      "player": "Patrick Mahomes",
+      "stat": "Passing Yards",
+      "line": 257.0,
+      "actual": 196.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 64.3
+    },
+    {
+      "sport": "nfl",
+      "tranche": "p75",
+      "player": "Patrick Mahomes",
+      "stat": "Passing Yards",
+      "line": 280.0,
+      "actual": 196.0,
+      "hit": false,
+      "snapshotDate": "2026-12-22",
+      "gradedDate": "2026-12-28",
+      "shown": 28.6
     }
   ],
   "summary": {
@@ -131025,18 +132141,18 @@
       "rate": 13.6
     },
     "nfl_p25": {
-      "graded": 3053,
-      "hits": 2047,
+      "graded": 3084,
+      "hits": 2067,
       "rate": 67.0
     },
     "nfl_p50": {
-      "graded": 3053,
-      "hits": 1427,
-      "rate": 46.7
+      "graded": 3084,
+      "hits": 1442,
+      "rate": 46.8
     },
     "nfl_p75": {
-      "graded": 3053,
-      "hits": 835,
+      "graded": 3084,
+      "hits": 844,
       "rate": 27.4
     },
     "cfb_ats": {
