@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-28T02:58:32+00:00",
+ "lastRun": "2026-12-28T09:37:05+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,7 +10,7 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 97.0
+       "pct": 99.0
       },
       {
        "name": "CeeDee Lamb",
@@ -34,7 +34,7 @@
       },
       {
        "name": "Joe Burrow",
-       "pct": 35.0
+       "pct": 30.0
       },
       {
        "name": "Kirk Cousins",
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-28T02:58:32+00:00",
+   "fetchedAt": "2026-12-28T09:37:05+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 16.0
    },
-   "fetchedAt": "2026-12-28T02:58:32+00:00",
+   "fetchedAt": "2026-12-28T09:37:05+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-28T02:58:32+00:00",
+   "fetchedAt": "2026-12-28T09:37:05+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-28T02:58:32+00:00",
+   "fetchedAt": "2026-12-28T09:37:05+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -112,15 +112,35 @@
      "flow": {
       "totalVolume": 184.09,
       "latestOI": 6699.56,
-      "oiChange": -14.0,
+      "oiChange": -14.099999999999454,
       "oiSeries": [
-       6713.56,
        6713.66,
        6713.66,
        6713.66,
        6713.66,
        6699.56,
+       6699.56,
        6699.56
+      ]
+     }
+    },
+    {
+     "ticker": "KXWNBA-27-MIN",
+     "name": "Minnesota",
+     "price": 19.0,
+     "depth": null,
+     "flow": {
+      "totalVolume": 3203.24,
+      "latestOI": 6139.51,
+      "oiChange": 3203.2400000000002,
+      "oiSeries": [
+       2936.27,
+       3439.51,
+       3534.51,
+       3534.51,
+       3534.51,
+       4839.51,
+       6139.51
       ]
      }
     },
@@ -144,8 +164,8 @@
      }
     }
    ],
-   "fetchedAt": "2026-12-27T23:02:44+00:00",
-   "stale": true
+   "fetchedAt": "2026-12-28T09:37:05+00:00",
+   "stale": false
   }
  }
 }
