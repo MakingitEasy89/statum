@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-28T01:43:22+00:00",
+ "lastRun": "2026-12-28T02:58:32+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -30,11 +30,11 @@
      "options": [
       {
        "name": "Jordan Love",
-       "pct": 61.0
+       "pct": 63.0
       },
       {
        "name": "Joe Burrow",
-       "pct": 31.0
+       "pct": 35.0
       },
       {
        "name": "Kirk Cousins",
@@ -42,9 +42,29 @@
       }
      ],
      "totalMarkets": 29
+    },
+    {
+     "category": "Interceptions Leader",
+     "source": "kalshi",
+     "ticker": "KXLEADERNFLINT",
+     "options": [
+      {
+       "name": "Xavier McKinney",
+       "pct": 98.0
+      },
+      {
+       "name": "Alex Anzalone",
+       "pct": 9.0
+      },
+      {
+       "name": "Amani Hooker",
+       "pct": 9.0
+      }
+     ],
+     "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-28T01:43:22+00:00",
+   "fetchedAt": "2026-12-28T02:58:32+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -65,21 +85,21 @@
     "Chicago": 1.0,
     "Atlanta": 16.0
    },
-   "fetchedAt": "2026-12-28T01:43:22+00:00",
+   "fetchedAt": "2026-12-28T02:58:32+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-28T01:43:22+00:00",
+   "fetchedAt": "2026-12-28T02:58:32+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-28T01:43:22+00:00",
+   "fetchedAt": "2026-12-28T02:58:32+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
