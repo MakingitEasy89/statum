@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-29T09:21:16+00:00",
+ "lastRun": "2026-12-29T21:18:55+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -10,15 +10,15 @@
      "options": [
       {
        "name": "Jaxon Smith-Njigba",
-       "pct": 99.0
-      },
-      {
-       "name": "CeeDee Lamb",
-       "pct": 5.0
+       "pct": 95.0
       },
       {
        "name": "Christian Watson",
        "pct": 4.0
+      },
+      {
+       "name": "Chris Olave",
+       "pct": 2.0
       }
      ],
      "totalMarkets": 29
@@ -30,15 +30,15 @@
      "options": [
       {
        "name": "Jordan Love",
-       "pct": 41.0
+       "pct": 43.0
       },
       {
        "name": "Joe Burrow",
-       "pct": 33.0
+       "pct": 32.0
       },
       {
-       "name": "Kirk Cousins",
-       "pct": 6.0
+       "name": "Bryce Young",
+       "pct": 10.0
       }
      ],
      "totalMarkets": 29
@@ -64,42 +64,42 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2026-12-29T09:21:16+00:00",
+   "fetchedAt": "2026-12-29T21:18:55+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
    "data": {
-    "Washington": 4.0,
-    "Toronto": 1.0,
+    "Washington": 6.0,
+    "Toronto": 2.0,
     "Seattle": 2.0,
-    "Phoenix": 1.0,
-    "Portland": 1.0,
+    "Phoenix": 2.0,
+    "Portland": 3.0,
     "New York": 9.0,
     "Minnesota": 19.0,
     "Las Vegas": 14.0,
     "Los Angeles": 2.0,
     "Indiana": 12.0,
-    "Houston": 1.0,
-    "Golden State": 24.0,
+    "Houston": 2.0,
+    "Golden State": 29.0,
     "Dallas": 8.0,
-    "Chicago": 1.0,
+    "Chicago": 2.0,
     "Atlanta": 16.0
    },
-   "fetchedAt": "2026-12-29T09:21:16+00:00",
+   "fetchedAt": "2026-12-29T21:18:55+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2026-12-29T09:21:16+00:00",
+   "fetchedAt": "2026-12-29T21:18:55+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2026-12-29T09:21:16+00:00",
+   "fetchedAt": "2026-12-29T21:18:55+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
