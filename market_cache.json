@@ -1,5 +1,5 @@
 {
- "lastRun": "2027-01-01T21:26:35+00:00",
+ "lastRun": "2027-01-02T09:02:49+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -30,15 +30,15 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 45.0
+       "pct": 44.0
       },
       {
        "name": "Jordan Love",
-       "pct": 38.0
+       "pct": 26.0
       },
       {
-       "name": "Bryce Young",
-       "pct": 6.0
+       "name": "Kirk Cousins",
+       "pct": 7.0
       }
      ],
      "totalMarkets": 29
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2027-01-01T21:26:35+00:00",
+   "fetchedAt": "2027-01-02T09:02:49+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -75,31 +75,31 @@
     "Phoenix": 2.0,
     "Portland": 3.0,
     "New York": 9.0,
-    "Minnesota": 20.0,
+    "Minnesota": 18.0,
     "Las Vegas": 13.0,
     "Los Angeles": 3.0,
-    "Indiana": 12.0,
+    "Indiana": 11.0,
     "Houston": 2.0,
-    "Golden State": 28.0,
+    "Golden State": 29.0,
     "Dallas": 8.0,
     "Chicago": 2.0,
     "Atlanta": 12.0
    },
-   "fetchedAt": "2027-01-01T21:26:35+00:00",
+   "fetchedAt": "2027-01-02T09:02:49+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2027-01-01T21:26:35+00:00",
+   "fetchedAt": "2027-01-02T09:02:49+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2027-01-01T21:26:35+00:00",
+   "fetchedAt": "2027-01-02T09:02:49+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
