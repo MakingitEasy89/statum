@@ -1,5 +1,5 @@
 {
- "lastRun": "2027-01-02T09:02:49+00:00",
+ "lastRun": "2027-01-02T19:30:54+00:00",
  "sections": {
   "nflLeaders": {
    "data": [
@@ -30,11 +30,11 @@
      "options": [
       {
        "name": "Joe Burrow",
-       "pct": 44.0
+       "pct": 47.0
       },
       {
        "name": "Jordan Love",
-       "pct": 26.0
+       "pct": 37.0
       },
       {
        "name": "Kirk Cousins",
@@ -64,7 +64,7 @@
      "totalMarkets": 34
     }
    ],
-   "fetchedAt": "2027-01-02T09:02:49+00:00",
+   "fetchedAt": "2027-01-02T19:30:54+00:00",
    "stale": false
   },
   "wnbaChampKalshi": {
@@ -85,21 +85,21 @@
     "Chicago": 2.0,
     "Atlanta": 12.0
    },
-   "fetchedAt": "2027-01-02T09:02:49+00:00",
+   "fetchedAt": "2027-01-02T19:30:54+00:00",
    "stale": false
   },
   "wnbaChampPoly": {
    "data": {
     "Golden State": 100.0
    },
-   "fetchedAt": "2027-01-02T09:02:49+00:00",
+   "fetchedAt": "2027-01-02T19:30:54+00:00",
    "stale": false
   },
   "mlbChampPoly": {
    "data": {
     "Milwaukee Brewers": 100.0
    },
-   "fetchedAt": "2027-01-02T09:02:49+00:00",
+   "fetchedAt": "2027-01-02T19:30:54+00:00",
    "stale": false
   },
   "wnbaDepthFlow": {
@@ -107,20 +107,20 @@
     {
      "ticker": "KXWNBA-27-MIN",
      "name": "Minnesota",
-     "price": 19.0,
+     "price": 18.0,
      "depth": null,
      "flow": {
-      "totalVolume": 3725.67,
-      "latestOI": 7165.18,
-      "oiChange": 3630.67,
+      "totalVolume": 10070.97,
+      "latestOI": 13604.34,
+      "oiChange": 8764.83,
       "oiSeries": [
-       3534.51,
-       3534.51,
-       3534.51,
        4839.51,
        6139.51,
        6169.04,
-       7165.18
+       7165.18,
+       10504.34,
+       12604.34,
+       13604.34
       ]
      }
     },
@@ -130,21 +130,22 @@
      "price": 13.0,
      "depth": null,
      "flow": {
-      "totalVolume": 0.13,
-      "latestOI": 3694.38,
-      "oiChange": 0.0,
+      "totalVolume": 1.2599999999999998,
+      "latestOI": 3695.51,
+      "oiChange": 1.1300000000001091,
       "oiSeries": [
        3694.38,
        3694.38,
        3694.38,
-       3694.38,
-       3694.38
+       3695.51,
+       3695.51,
+       3695.51
       ]
      }
     }
    ],
-   "fetchedAt": "2026-12-31T02:05:20+00:00",
-   "stale": true
+   "fetchedAt": "2027-01-02T19:30:54+00:00",
+   "stale": false
   }
  }
 }
